@@ -1,1 +1,1 @@
-Welcome to the wp-stream wiki!
+Welcome to the [Stream](http://wordpress.org/plugins/stream/) plugin wiki!
