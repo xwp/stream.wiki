@@ -1,7 +1,12 @@
 Welcome to the [Stream](https://wp-stream.com) plugin wiki!
 
-#### Pages
+#### Developer API
 
 * [Action Reference](https://github.com/wp-stream/stream/wiki/Action-Reference)
 * [Filter Reference](https://github.com/wp-stream/stream/wiki/Filter-Reference)
 * [Function Reference](https://github.com/wp-stream/stream/wiki/Function-Reference)
+
+### Connectors
+
+* [Connectors Reference](https://github.com/wp-stream/stream/wiki/Connectors-Reference)
+* [Creating a Custom Connector](https://github.com/wp-stream/stream/wiki/Creating-a-Custom-Connector)
