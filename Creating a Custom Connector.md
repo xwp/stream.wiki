@@ -20,6 +20,8 @@ These second-level Contexts help to further categorize actions that are happenin
 
 For example, if there is a custom post type called "Books" and there is a book post called "Moby Dick" that is updated, the Stream record would look like this:
 
-Summary: "Moby Dick" book updated
-Contexts: Posts > Books
-Action: Updated
+**Summary:** "Moby Dick" book updated
+
+**Contexts:** Posts > Books
+
+**Action:** Updated
