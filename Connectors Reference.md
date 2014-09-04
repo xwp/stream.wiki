@@ -199,7 +199,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 **Homepage:** http://www.advancedcustomfields.com/
 
-**Plugin page:** https://wordpress.org/plugins/advanced-custom-fields/
+**Download:** https://wordpress.org/plugins/advanced-custom-fields/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
@@ -220,7 +220,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 **Homepage:** http://bbpress.org
 
-**Plugin page:** https://wordpress.org/plugins/bbpress/
+**Download:** https://wordpress.org/plugins/bbpress/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
@@ -249,7 +249,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 **Homepage:** http://buddypress.org
 
-**Plugin page:** https://wordpress.org/plugins/buddypress/
+**Download:** https://wordpress.org/plugins/buddypress/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
@@ -257,7 +257,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 **Homepage:** https://easydigitaldownloads.com
 
-**Plugin page:** https://wordpress.org/plugins/easy-digital-downloads/
+**Download:** https://wordpress.org/plugins/easy-digital-downloads/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
@@ -265,13 +265,15 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 **Homepage:** http://www.gravityforms.com
 
+**Download:** _Premium only_
+
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## Jetpack
 
 **Homepage:** http://jetpack.me
 
-**Plugin page:** https://wordpress.org/plugins/jetpack/
+**Download:** https://wordpress.org/plugins/jetpack/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
@@ -279,7 +281,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 **Homepage:** http://www.woothemes.com/woocommerce/
 
-**Plugin page:** https://wordpress.org/plugins/woocommerce/
+**Download:** https://wordpress.org/plugins/woocommerce/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
@@ -287,6 +289,6 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 **Homepage:** https://yoast.com/wordpress/plugins/seo/
 
-**Plugin page:** https://wordpress.org/plugins/wordpress-seo/
+**Download:** https://wordpress.org/plugins/wordpress-seo/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
