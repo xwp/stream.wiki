@@ -44,6 +44,8 @@ These connectors track WordPress core actions.
 
 ## Installer
 
+**Since:** 0.2.0
+
 **Contexts**
 * Themes
 * Plugins
@@ -57,6 +59,8 @@ These connectors track WordPress core actions.
 * Updated
 
 ## Media
+
+**Since:** 0.2.0
 
 **Contexts**
 
@@ -82,6 +86,8 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 
 ## Menus
 
+**Since:** 0.2.0
+
 **Contexts**
 * {Nav Menu Name}
 
@@ -93,6 +99,8 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 * Unassigned
 
 ## Posts
+
+**Since:** 0.2.0
 
 **Contexts**
 * Posts
@@ -137,6 +145,8 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 
 ## Users
 
+**Since:** 0.2.0
+
 **Contexts**
 * Users
 * Sessions
@@ -152,6 +162,8 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 * Log Out
 
 ## Widgets
+
+**Since:** 0.2.0
 
 **Contexts**
 * Widgets
