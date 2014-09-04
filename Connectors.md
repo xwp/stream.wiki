@@ -1,0 +1,184 @@
+# Core Connectors
+
+## Blogs
+
+**Contexts**
+* {Blog Name}
+
+**Actions**
+* Updated
+* Created
+* Archived
+* Deleted
+
+## Comments
+
+**Contexts**
+* Comments
+* {Post Type Name}
+
+**Actions**
+* Created
+* Edited
+* Replied
+* Approved
+* Unapproved
+* Trashed
+* Restored
+* Marked as Spam
+* Unmarked as Spam
+* Deleted
+* Duplicate
+* Throttled
+
+## Editor
+
+**Contexts**
+* Themes
+* Plugins
+
+**Actions**
+* Updated
+
+## Installer
+
+**Contexts**
+* Themes
+* Plugins
+* WordPress
+
+**Actions**
+* Installed
+* Activated
+* Deactivated
+* Deleted
+* Updated
+
+## Media
+
+**Contexts**
+
+Based on extension types used by `wp_ext2type()` found in wp-includes/functions.php.
+
+* Image
+* Audio
+* Video
+* Document
+* Spreadsheet
+* Interactive
+* Text
+* Archive
+* Code
+
+**Actions**
+* Attached
+* Uploaded
+* Updated
+* Deleted
+* Assigned
+* Unassigned
+
+## Menus
+
+**Contexts**
+* {Nav Menu Name}
+
+**Actions**
+* Created
+* Updated
+* Deleted
+* Assigned
+* Unassigned
+
+## Posts
+
+**Contexts**
+* Posts
+* Pages
+* {Post Type Name}
+
+**Actions**
+* Created
+* Updated
+* Trashed
+* Deleted
+
+## Settings
+
+**Contexts**
+* Settings
+* General
+* Writing
+* Reading
+* Discussion
+* Media
+* Permalinks
+* Network
+* Stream
+* Stream Network
+* Stream Defaults
+* Custom Background
+* Custom Header
+
+**Actions**
+* Updated
+
+## Taxonomies
+
+**Contexts**
+* {Taxonomy Name}
+
+**Actions**
+* Created
+* Updated
+* Deleted
+
+## Users
+
+**Contexts**
+* Users
+* Sessions
+* Profiles
+
+**Actions**
+* Updated
+* Created
+* Deleted
+* Password Reset
+* Lost Password
+* Log In
+* Log Out
+
+## Widgets
+
+**Contexts**
+* Widgets
+
+**Actions**
+* Added
+* Removed
+* Moved
+* Created
+* Deleted
+* Deactivated
+* Reactivated
+* Updated
+* Sorted
+
+# Plugin Connectors
+
+## Advanced Custom Fields
+
+## bbPress
+
+## BuddyPress
+
+## Easy Digital Downloads
+
+## Gravity Forms
+
+## Jetpack
+
+## WooCommerce
+
+## WordPress SEO by Yoast
