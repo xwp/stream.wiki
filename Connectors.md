@@ -1,5 +1,7 @@
 # Core Connectors
 
+These connectors track WordPress core actions.
+
 ## Blogs
 
 **Contexts**
@@ -166,6 +168,8 @@ Based on extension types used by `wp_ext2type()` found in wp-includes/functions.
 * Sorted
 
 # Plugin Connectors
+
+These connectors are bundled with Stream to track activity performed by certain plugins.
 
 ## Advanced Custom Fields
 
