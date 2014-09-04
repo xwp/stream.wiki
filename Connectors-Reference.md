@@ -197,7 +197,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## Advanced Custom Fields
 
-**Homepage:** http://www.advancedcustomfields.com/
+**Home Page:** http://www.advancedcustomfields.com/
 
 **Download:** https://wordpress.org/plugins/advanced-custom-fields/
 
@@ -218,7 +218,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## bbPress
 
-**Homepage:** http://bbpress.org
+**Home Page:** http://bbpress.org
 
 **Download:** https://wordpress.org/plugins/bbpress/
 
@@ -247,7 +247,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## BuddyPress
 
-**Homepage:** http://buddypress.org
+**Home Page:** http://buddypress.org
 
 **Download:** https://wordpress.org/plugins/buddypress/
 
@@ -255,7 +255,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## Easy Digital Downloads
 
-**Homepage:** https://easydigitaldownloads.com
+**Home Page:** https://easydigitaldownloads.com
 
 **Download:** https://wordpress.org/plugins/easy-digital-downloads/
 
@@ -263,7 +263,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## Gravity Forms
 
-**Homepage:** http://www.gravityforms.com
+**Home Page:** http://www.gravityforms.com
 
 **Download:** _Premium only_
 
@@ -271,7 +271,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## Jetpack
 
-**Homepage:** http://jetpack.me
+**Home Page:** http://jetpack.me
 
 **Download:** https://wordpress.org/plugins/jetpack/
 
@@ -279,7 +279,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## WooCommerce
 
-**Homepage:** http://www.woothemes.com/woocommerce/
+**Home Page:** http://www.woothemes.com/woocommerce/
 
 **Download:** https://wordpress.org/plugins/woocommerce/
 
@@ -287,7 +287,7 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## WordPress SEO by Yoast
 
-**Homepage:** https://yoast.com/wordpress/plugins/seo/
+**Home Page:** https://yoast.com/wordpress/plugins/seo/
 
 **Download:** https://wordpress.org/plugins/wordpress-seo/
 
