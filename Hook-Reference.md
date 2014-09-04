@@ -16,6 +16,9 @@ do_action( 'wp_stream_admin_menu_screens' );
 **Source file:** classes/class-wp-stream-admin.php
 
 
+***
+
+
 ## wp_stream_after_connectors_registration
 
 Fires after all connectors have been registered.
@@ -35,6 +38,9 @@ do_action( 'wp_stream_after_connectors_registration', $connectors );
 **`$connectors` (array)** - An array of connector slug/label pairs.
 
 
+***
+
+
 ## wp_stream_after_list_table
 
 Fires after the list table is displayed.
@@ -48,6 +54,9 @@ do_action( 'wp_stream_after_list_table' );
 **Since:** [1.0.0](https://github.com/wp-stream/stream/releases/tag/1.0)
 
 **Source file:** classes/class-wp-stream-list-table.php
+
+
+***
 
 
 ## wp_stream_insert_column_default-{$column_title}
@@ -98,6 +107,9 @@ apply_filters( 'wp_stream_check_connector_is_excluded', $is_excluded, $connector
 **`$excluded_connectors` (array)** - An array of all excluded connector slugs.
 
 
+***
+
+
 ## wp_stream_connectors
 
 Allows for adding additional connectors via classes that extend `WP_Stream_Connector`.
@@ -115,6 +127,9 @@ apply_filters( 'wp_stream_connectors', $classes );
 ### Params
 
 **`$classes` (array)** - An array of connector class names.
+
+
+***
 
 
 ## wp_stream_record_array
