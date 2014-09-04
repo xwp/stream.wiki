@@ -169,7 +169,7 @@ Based on extension types used by `wp_ext2type()` found in wp-includes/functions.
 
 # Plugin Connectors
 
-These connectors are bundled with Stream to track activity performed by certain plugins. Both Stream and the plugin must both be activated at the same time in order for this activity to be logged.
+These connectors are bundled with Stream to track activity performed by certain plugins. Both Stream and the plugin must be activated at the same time in order for this activity to be logged.
 
 ## Advanced Custom Fields
 
