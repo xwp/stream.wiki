@@ -4,6 +4,8 @@ These connectors track WordPress core actions.
 
 ## Blogs
 
+**Since:** [1.4.0](https://github.com/wp-stream/stream/releases/tag/1.4.0)
+
 **Contexts**
 * {Blog Name}
 
