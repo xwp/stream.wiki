@@ -55,8 +55,9 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	/**
 	 * Actions registered for this connector
 	 *
-	 * These are actions that My Plugin has created, we will create callbacks
-	 * for each of these actions.
+	 * These are actions that My Plugin has created, we are defining them here to
+	 * tell Stream to run a callback each time this action is fired so we can
+	 * log information about what happened.
 	 *
 	 * @var array
 	 */
