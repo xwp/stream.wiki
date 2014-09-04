@@ -44,7 +44,7 @@ These connectors track WordPress core actions.
 
 ## Installer
 
-**Since:** 0.2.0
+**Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
 
 **Contexts**
 * Themes
@@ -60,7 +60,7 @@ These connectors track WordPress core actions.
 
 ## Media
 
-**Since:** 0.2.0
+**Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
 
 **Contexts**
 
@@ -86,7 +86,7 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 
 ## Menus
 
-**Since:** 0.2.0
+**Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
 
 **Contexts**
 * {Nav Menu Name}
@@ -100,7 +100,7 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 
 ## Posts
 
-**Since:** 0.2.0
+**Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
 
 **Contexts**
 * Posts
@@ -145,7 +145,7 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 
 ## Users
 
-**Since:** 0.2.0
+**Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
 
 **Contexts**
 * Users
@@ -163,7 +163,7 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 
 ## Widgets
 
-**Since:** 0.2.0
+**Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
 
 **Contexts**
 * Widgets
