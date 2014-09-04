@@ -197,8 +197,9 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## Advanced Custom Fields
 
-**Plugin page:** https://wordpress.org/plugins/advanced-custom-fields/
 **Homepage:** http://www.advancedcustomfields.com/
+
+**Plugin page:** https://wordpress.org/plugins/advanced-custom-fields/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
@@ -217,8 +218,9 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## bbPress
 
-**Plugin page:** https://wordpress.org/plugins/bbpress/
 **Homepage:** http://bbpress.org
+
+**Plugin page:** https://wordpress.org/plugins/bbpress/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
@@ -245,15 +247,17 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## BuddyPress
 
-**Plugin page:** https://wordpress.org/plugins/buddypress/
 **Homepage:** http://buddypress.org
+
+**Plugin page:** https://wordpress.org/plugins/buddypress/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## Easy Digital Downloads
 
-**Plugin page:** https://wordpress.org/plugins/easy-digital-downloads/
 **Homepage:** https://easydigitaldownloads.com
+
+**Plugin page:** https://wordpress.org/plugins/easy-digital-downloads/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
@@ -265,21 +269,24 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## Jetpack
 
-**Plugin page:** https://wordpress.org/plugins/jetpack/
 **Homepage:** http://jetpack.me
+
+**Plugin page:** https://wordpress.org/plugins/jetpack/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## WooCommerce
 
-**Plugin page:** https://wordpress.org/plugins/woocommerce/
 **Homepage:** http://www.woothemes.com/woocommerce/
+
+**Plugin page:** https://wordpress.org/plugins/woocommerce/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## WordPress SEO by Yoast
 
-**Plugin page:** https://wordpress.org/plugins/wordpress-seo/
 **Homepage:** https://yoast.com/wordpress/plugins/seo/
+
+**Plugin page:** https://wordpress.org/plugins/wordpress-seo/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
