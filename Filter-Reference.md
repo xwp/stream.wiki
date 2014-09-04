@@ -34,7 +34,7 @@ apply_filters( 'wp_stream_connectors', $classes );
 
 **Return:** void
 
-**Since:** [0.0.2](https://github.com/wp-stream/stream/releases/tag/0.2)
+**Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
 
 **Source file:** classes/class-wp-stream-connectors.php
 
@@ -56,7 +56,7 @@ apply_filters( 'wp_stream_record_array', $records );
 
 **Return:** void
 
-**Since:** [0.0.2](https://github.com/wp-stream/stream/releases/tag/0.2)
+**Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
 
 **Source file:** classes/class-wp-stream-db.php
 
