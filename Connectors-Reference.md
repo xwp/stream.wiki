@@ -15,6 +15,8 @@ These connectors track WordPress core actions.
 
 ## Comments
 
+**Since:** [0.9.0](https://github.com/wp-stream/stream/releases/tag/0.9)
+
 **Contexts**
 * Comments
 * {Post Type Name}
@@ -34,6 +36,8 @@ These connectors track WordPress core actions.
 * Throttled
 
 ## Editor
+
+**Since:** [1.3.1](https://github.com/wp-stream/stream/releases/tag/1.3.1)
 
 **Contexts**
 * Themes
@@ -115,6 +119,8 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 
 ## Settings
 
+**Since:** [0.7.0](https://github.com/wp-stream/stream/releases/tag/0.7)
+
 **Contexts**
 * Settings
 * General
@@ -134,6 +140,8 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 * Updated
 
 ## Taxonomies
+
+**Since:** [0.7.0](https://github.com/wp-stream/stream/releases/tag/0.7)
 
 **Contexts**
 * {Taxonomy Name}
