@@ -197,6 +197,9 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## Advanced Custom Fields
 
+**Plugin page:** https://wordpress.org/plugins/advanced-custom-fields/
+**Homepage:** http://www.advancedcustomfields.com/
+
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 **Contexts**
@@ -213,6 +216,9 @@ These connectors are bundled with Stream to track activity performed by certain 
 * Deleted
 
 ## bbPress
+
+**Plugin page:** https://wordpress.org/plugins/bbpress/
+**Homepage:** http://bbpress.org
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
@@ -239,24 +245,41 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## BuddyPress
 
+**Plugin page:** https://wordpress.org/plugins/buddypress/
+**Homepage:** http://buddypress.org
+
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## Easy Digital Downloads
+
+**Plugin page:** https://wordpress.org/plugins/easy-digital-downloads/
+**Homepage:** https://easydigitaldownloads.com
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## Gravity Forms
 
+**Homepage:** http://www.gravityforms.com
+
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## Jetpack
+
+**Plugin page:** https://wordpress.org/plugins/jetpack/
+**Homepage:** http://jetpack.me
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## WooCommerce
 
+**Plugin page:** https://wordpress.org/plugins/woocommerce/
+**Homepage:** http://www.woothemes.com/woocommerce/
+
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## WordPress SEO by Yoast
+
+**Plugin page:** https://wordpress.org/plugins/wordpress-seo/
+**Homepage:** https://yoast.com/wordpress/plugins/seo/
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
