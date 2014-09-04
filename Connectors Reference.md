@@ -4,7 +4,7 @@ These connectors track WordPress core actions.
 
 ## Blogs
 
-_Only active on multisite installs._
+_Requires multisite_
 
 **Since:** [1.4.0](https://github.com/wp-stream/stream/releases/tag/1.4.0)
 
