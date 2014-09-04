@@ -2,7 +2,7 @@
 
 Gets a specific external variable by name and optionally filters it.
 
-This is a polyfill function intended to be used in place of PHP's native `filter_input()` function, which can occasionally be unreliable. See issue [#257](https://github.com/wp-stream/stream/issues/257) for more info.
+This is a polyfill function intended to be used in place of PHP's native [`filter_input()`](http://php.net/manual/en/function.filter-input.php) function, which can occasionally be unreliable. See issue [#257](https://github.com/wp-stream/stream/issues/257) for more info.
 
 ```php
 wp_stream_filter_input( $type, $variable_name, $filter = null, $options = array() );
@@ -32,7 +32,7 @@ wp_stream_filter_input( $type, $variable_name, $filter = null, $options = array(
 
 Filters a variable with a specified filter.
 
-This is a polyfill function intended to be used in place of PHP's native `filter_var()` function, which can occasionally be unreliable. See issue [#257](https://github.com/wp-stream/stream/issues/257) for more info.
+This is a polyfill function intended to be used in place of PHP's native [`filter_var()`](http://php.net/manual/en/function.filter-var.php) function, which can occasionally be unreliable. See issue [#257](https://github.com/wp-stream/stream/issues/257) for more info.
 
 ```php
 wp_stream_filter_var( $var, $filter = null, $options = array() );
