@@ -1,6 +1,7 @@
-Welcome to the [Stream](http://wordpress.org/plugins/stream/) plugin wiki!
+Welcome to the [Stream](https://wp-stream.com) plugin wiki!
 
 #### Pages
 
-* [Default Connectors](https://github.com/x-team/wp-stream/wiki/Default-Connectors)
-* [Query Variables](https://github.com/x-team/wp-stream/wiki/Query-Variables)
+* [Action Reference](https://github.com/wp-stream/stream/wiki/Action-Reference)
+* [Filter Reference](https://github.com/wp-stream/stream/wiki/Filter-Reference)
+* [Function Reference](https://github.com/wp-stream/stream/wiki/Function-Reference)
