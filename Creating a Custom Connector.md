@@ -39,21 +39,14 @@ Every Connector registered in Stream must be a child class that inherits from th
 class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 
 	/**
-	 * Connector name/slug
+	 * Connector name/slug.
 	 *
 	 * @var string
 	 */
 	public static $name = 'my_plugin';
 
 	/**
-	 * The minimum version required for My Plugin
-	 *
-	 * @const string
-	 */
-	const PLUGIN_MIN_VERSION = '1.0.0';
-
-	/**
-	 * Actions registered for this connector
+	 * Actions registered for this connector.
 	 *
 	 * These are actions that My Plugin has created, we are defining them here to
 	 * tell Stream to run a callback each time this action is fired so we can
@@ -64,11 +57,22 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	public static $actions = array(
 		'my_plugin_create_thingy',
 		'my_plugin_update_thingy',
-		'my_plugin_delete_thingy',
+		'my_plugin_create_something',
+		'my_plugin_update_something',
 	);
 
 	/**
-	 * Check if plugin dependencies are satisfied and add an admin notice if not
+	 * The minimum version required for My Plugin.
+	 *
+	 * @const string
+	 */
+	const PLUGIN_MIN_VERSION = '1.0.0';
+
+	/**
+	 * Display an admin notice if plugin dependencies are not satisfied.
+	 *
+	 * If My Plugin does not have the minimum required version number specified
+	 * in the constant above, then Stream will display an admin notice for us.
 	 *
 	 * @return bool
 	 */
@@ -84,7 +88,62 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 		return false;
 	}
 
-	// @TODO
+	/**
+	 * Return translated connector label
+	 *
+	 * @return string
+	 */
+	public static function get_label() {
+		return __( 'My Plugin', 'my-plugin-text-domain' );
+	}
+
+	/**
+	 * Return translated context labels
+	 *
+	 * @return array
+	 */
+	public static function get_context_labels() {
+		return array(
+			'thingy'    => __( 'Thingy', 'my-plugin-text-domain' ),
+			'something' => __( 'Something', 'my-plugin-text-domain' ),
+		);
+	}
+
+	/**
+	 * Return translated action labels
+	 *
+	 * @return array
+	 */
+	public static function get_action_labels() {
+		return array(
+			'created' => __( 'Created', 'stream' ),
+			'updated' => __( 'Updated', 'stream' ),
+		);
+	}
+
+	/**
+	 * Track create and update actions on Thingies
+	 *
+	 * @param array $thingy
+	 * @param bool  $is_new
+	 */
+	public static function callback_my_plugin_create_thingy( $thingy, $is_new ) {
+		self::log(
+			sprintf(
+				__( '"%1$s" thingy %2$s', 'my-plugin-text-domain' ),
+				$thingy['title'],
+				$is_new ? __( 'created', 'stream' ) : __( 'updated', 'stream' )
+			),
+			array(
+				'action' => $is_new,
+				'id'     => $thingy['id'],
+				'title'  => $thingy['title'],
+			),
+			$thingy['id'],
+			'thingy', // Context
+			$is_new ? 'created' : 'updated' // Action
+		);
+	}
 
 }
 ```
