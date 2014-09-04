@@ -18,7 +18,7 @@ A Connector should be thought of as a top-level Context, and Contexts listed wit
 
 These second-level Contexts help to further categorize actions that are happening within the Connector we are tracking.
 
-For example, if there is a custom post type called "Books" and there is a book post called "Moby Dick" that is updated, the Stream record would look like this:
+For example, if there is a custom post type called "Books" and there is a book post called "Moby Dick" that is updated, the Stream record data would look like this:
 
 **Summary:** "Moby Dick" book updated
 
