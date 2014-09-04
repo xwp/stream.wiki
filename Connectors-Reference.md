@@ -195,16 +195,32 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 ## Advanced Custom Fields
 
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
+
 ## bbPress
+
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## BuddyPress
 
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
+
 ## Easy Digital Downloads
+
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## Gravity Forms
 
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
+
 ## Jetpack
+
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
 ## WooCommerce
 
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
+
 ## WordPress SEO by Yoast
+
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
