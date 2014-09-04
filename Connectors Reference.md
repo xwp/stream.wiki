@@ -197,9 +197,43 @@ These connectors are bundled with Stream to track activity performed by certain 
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
 
+**Contexts**
+* Field Groups
+* Fields
+* Rules
+* Options
+* Values
+
+**Actions**
+* Created
+* Updated
+* Added
+* Deleted
+
 ## bbPress
 
 **Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
+
+**Contexts**
+* Settings
+
+**Actions**
+* Created
+* Updated
+* Activated
+* Deactivated
+* Deleted
+* Trashed
+* Restored
+* Generated
+* Imported
+* Exported
+* Closed
+* Opened
+* Sticked
+* Unsticked
+* Marked as spam
+* Unmarked as spam
 
 ## BuddyPress
 
