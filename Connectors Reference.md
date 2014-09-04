@@ -60,7 +60,7 @@ These connectors track WordPress core actions.
 
 **Contexts**
 
-Based on extension types used by `wp_ext2type()` found in wp-includes/functions.php.
+Based on extension types used by `wp_ext2type()` found in [wp-includes/functions.php](https://github.com/WordPress/WordPress/blob/master/wp-includes/functions.php).
 
 * Image
 * Audio
