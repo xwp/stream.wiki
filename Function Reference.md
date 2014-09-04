@@ -1,4 +1,4 @@
-## wp_stream_filter_input
+## wp_stream_filter_input()
 
 Gets a specific external variable by name and optionally filters it.
 
@@ -28,7 +28,7 @@ wp_stream_filter_input( $type, $variable_name, $filter = null, $options = array(
 ***
 
 
-## wp_stream_filter_var
+## wp_stream_filter_var()
 
 Filters a variable with a specified filter.
 
