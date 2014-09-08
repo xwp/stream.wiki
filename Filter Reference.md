@@ -2,14 +2,6 @@
 
 Allows excluded connectors to be overridden and registered.
 
-**Since:** [1.3.0](https://github.com/wp-stream/stream/releases/tag/1.3.0)
-
-**Source file:** classes/class-wp-stream-connectors.php
-
-```php
-apply_filters( 'wp_stream_check_connector_is_excluded', $is_excluded, $connector, $excluded_connectors );
-```
-
 #### Return
 `$is_excluded` **(bool)** True if excluded, otherwise false.
 
@@ -19,6 +11,15 @@ apply_filters( 'wp_stream_check_connector_is_excluded', $is_excluded, $connector
 
 `$excluded_connectors` **(array)** An array of all excluded connector slugs.
 
+#### Changelog
+
+**Since:** [1.3.0](https://github.com/wp-stream/stream/releases/tag/1.3.0)
+
+**Source file:** classes/class-wp-stream-connectors.php
+
+```php
+apply_filters( 'wp_stream_check_connector_is_excluded', $is_excluded, $connector, $excluded_connectors );
+```
 
 ***
 
@@ -26,6 +27,11 @@ apply_filters( 'wp_stream_check_connector_is_excluded', $is_excluded, $connector
 ### `wp_stream_connectors`
 
 Allows for adding additional connectors via classes that extend `WP_Stream_Connector`.
+
+#### Return
+`$classes` **(array)** An array of connector class names.
+
+#### Changelog
 
 **Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
 
@@ -35,9 +41,6 @@ Allows for adding additional connectors via classes that extend `WP_Stream_Conne
 apply_filters( 'wp_stream_connectors', $classes );
 ```
 
-#### Return
-`$classes` **(array)** An array of connector class names.
-
 
 ***
 
@@ -45,6 +48,11 @@ apply_filters( 'wp_stream_connectors', $classes );
 ### `wp_stream_disable_admin_access`
 
 Manually disable Stream from the WP Admin for certain cases, such as, [blocking specific users](https://github.com/wp-stream/stream/wiki/Customizing-who-can-view-and-manage-Stream#managing-stream).
+
+#### Return
+**(bool)** True if disabled, otherwise false.
+
+#### Changelog
 
 **Since:** [1.4.0](https://github.com/wp-stream/stream/releases/tag/1.4.0)
 
@@ -54,9 +62,6 @@ Manually disable Stream from the WP Admin for certain cases, such as, [blocking 
 apply_filters( 'wp_stream_disable_admin_access', false );
 ```
 
-#### Return
-**(bool)** True if disabled, otherwise false.
-
 
 ***
 
@@ -65,6 +70,11 @@ apply_filters( 'wp_stream_disable_admin_access', false );
 
 Allows modification of record information just before logging occurs.
 
+#### Return
+`$records` **(array)** An array of record data.
+
+#### Changelog
+
 **Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
 
 **Source file:** classes/class-wp-stream-db.php
@@ -72,6 +82,3 @@ Allows modification of record information just before logging occurs.
 ```php
 apply_filters( 'wp_stream_record_array', $records );
 ```
-
-#### Return
-`$records` **(array)** An array of record data.
