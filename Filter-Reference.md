@@ -12,7 +12,7 @@ apply_filters( 'wp_stream_check_connector_is_excluded', $is_excluded, $connector
 
 **Source file:** classes/class-wp-stream-connectors.php
 
-### Params
+#### Params
 
 **`$is_excluded` (bool)** - True if excluded, otherwise false.
 
@@ -24,7 +24,7 @@ apply_filters( 'wp_stream_check_connector_is_excluded', $is_excluded, $connector
 ***
 
 
-## wp_stream_connectors
+### `wp_stream_connectors`
 
 Allows for adding additional connectors via classes that extend `WP_Stream_Connector`.
 
@@ -38,7 +38,7 @@ apply_filters( 'wp_stream_connectors', $classes );
 
 **Source file:** classes/class-wp-stream-connectors.php
 
-### Params
+#### Params
 
 **`$classes` (array)** - An array of connector class names.
 
@@ -46,7 +46,7 @@ apply_filters( 'wp_stream_connectors', $classes );
 ***
 
 
-## wp_stream_disable_admin_access
+### `wp_stream_disable_admin_access`
 
 Manually disable Stream from the WP Admin for certain cases, such as, [blocking specific users](https://github.com/wp-stream/stream/wiki/Customizing-who-can-view-and-manage-Stream#managing-stream).
 
@@ -64,7 +64,7 @@ apply_filters( 'wp_stream_disable_admin_access', false );
 ***
 
 
-## wp_stream_record_array
+### `wp_stream_record_array`
 
 Allows modification of record information just before logging occurs.
 
@@ -78,6 +78,6 @@ apply_filters( 'wp_stream_record_array', $records );
 
 **Source file:** classes/class-wp-stream-db.php
 
-### Params
+#### Params
 
 **`$records` (array)** - An array of record data.
