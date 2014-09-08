@@ -69,6 +69,28 @@ apply_filters( 'wp_stream_disable_admin_access', false );
 ***
 
 
+### `wp_stream_frontend_indicator`
+
+Displays an HTML comment in the front-end head to indicate that Stream is activated, and which version is currently in use.
+
+#### Return
+
+**(mixed)** HTML comment string or `FALSE` to disable.
+
+#### Changelog
+
+**Since:** [1.4.5](https://github.com/wp-stream/stream/releases/tag/1.4.5)
+
+**Source file:** stream.php
+
+```php
+add_filter( 'wp_stream_frontend_indicator', $comment );
+```
+
+
+***
+
+
 ### `wp_stream_record_array`
 
 Allows modification of record information just before logging occurs.
