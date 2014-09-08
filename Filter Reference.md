@@ -4,11 +4,11 @@ Customize the title of the Stream Account screen.
 
 #### Return
 
-**(void)**
+**`$admin_page_title` (string)**
 
 #### Params
 
-**`$admin_page_title` (string)** The title of the admin screen.
+**`$admin_page_title` (string)** The title of the Stream Account admin screen.
 
 #### Changelog
 
