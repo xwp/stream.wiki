@@ -1,6 +1,12 @@
 By default, Stream displays a lightweight front-end indicator to show that Stream is active and what version is being run.
 
-If you want to turn this off, you can use the following code:
+It looks like this:
+
+```html
+<!-- Stream WordPress user activity plugin v2.0.0 -->
+```
+
+If you want to turn this off, there is a filter available for doing so:
 
 
 ```php
