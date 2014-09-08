@@ -36,7 +36,7 @@ Customize the URL of action links in Stream Settings.
 
 **`$url` (string)** The URL of the action link.
 
-**`$record` (object)**
+**`$record` (object)** The record object.
 
 #### Changelog
 
