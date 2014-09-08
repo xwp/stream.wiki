@@ -2,15 +2,19 @@
 
 Fires just before the Stream list table is registered.
 
-```php
-do_action( 'wp_stream_admin_menu_screens' );
-```
+#### Return
 
-**Return:** void
+**void**
+
+#### Changelog
 
 **Since:** [1.4.0](https://github.com/wp-stream/stream/releases/tag/1.4.0)
 
 **Source file:** classes/class-wp-stream-admin.php
+
+```php
+do_action( 'wp_stream_admin_menu_screens' );
+```
 
 
 ***
@@ -20,19 +24,23 @@ do_action( 'wp_stream_admin_menu_screens' );
 
 Fires after all connectors have been registered.
 
-```php
-do_action( 'wp_stream_after_connectors_registration', $connectors );
-```
+#### Return
 
-**Return:** void
+**void**
+
+### Params
+
+**`$connectors` (array)** - An array of connector slug/label pairs.
+
+#### Changelog
 
 **Since:** [1.3.0](https://github.com/wp-stream/stream/releases/tag/1.3.0)
 
 **Source file:** classes/class-wp-stream-connectors.php
 
-### Params
-
-**`$connectors` (array)** - An array of connector slug/label pairs.
+```php
+do_action( 'wp_stream_after_connectors_registration', $connectors );
+```
 
 
 ***
@@ -42,15 +50,19 @@ do_action( 'wp_stream_after_connectors_registration', $connectors );
 
 Fires after the list table is displayed.
 
-```php
-do_action( 'wp_stream_after_list_table' );
-```
+#### Return
 
-**Return:** void
+**void**
+
+#### Changelog
 
 **Since:** [1.0.0](https://github.com/wp-stream/stream/releases/tag/1.0)
 
 **Source file:** classes/class-wp-stream-list-table.php
+
+```php
+do_action( 'wp_stream_after_list_table' );
+```
 
 
 ***
@@ -60,16 +72,20 @@ do_action( 'wp_stream_after_list_table' );
 
 Allows for the addition of content under a specified column.
 
-```php
-do_action( "wp_stream_insert_column_default-{$column_title}", $item );
-```
+#### Return
 
-**Return:** void
+**void**
+
+### Params
+
+**`$item` (object)** - Contents of the row
+
+#### Changelog
 
 **Since:** [1.0.0](https://github.com/wp-stream/stream/releases/tag/1.0)
 
 **Source file:** classes/class-wp-stream-list-table.php
 
-### Params
-
-**`$item` (object)** - Contents of the row
+```php
+do_action( "wp_stream_insert_column_default-{$column_title}", $item );
+```
