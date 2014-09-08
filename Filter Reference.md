@@ -1,4 +1,4 @@
-## `wp_stream_check_connector_is_excluded`
+### `wp_stream_check_connector_is_excluded`
 
 Allows excluded connectors to be overridden and registered.
 
