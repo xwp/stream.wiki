@@ -94,6 +94,32 @@ do_action( "wp_stream_insert_column_default-{$column_title}", $item );
 ***
 
 
+### `wp_stream_reports_view`
+
+Execute custom behavior before the view is included.
+
+#### Return
+
+**(void)**
+
+#### Params
+
+**`$view` (object)** The reports view object.
+
+#### Changelog
+
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
+
+**Source file:** extensions/reports/class-wp-stream-reports.php
+
+```php
+do_action( 'wp_stream_reports_view', $view );
+```
+
+
+***
+
+
 ### `wp_stream_site_connected`
 
 Fires just after a site has been connected to Stream.
