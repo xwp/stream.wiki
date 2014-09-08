@@ -65,13 +65,13 @@ apply_filters( 'wp_stream_disable_admin_access', false );
 
 Allows modification of record information just before logging occurs.
 
+**Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
+
+**Source file:** classes/class-wp-stream-db.php
+
 ```php
 apply_filters( 'wp_stream_record_array', $records );
 ```
 
 #### Return
 `$records` **(array)** An array of record data.
-
-**Since:** [0.2.0](https://github.com/wp-stream/stream/releases/tag/0.2)
-
-**Source file:** classes/class-wp-stream-db.php
