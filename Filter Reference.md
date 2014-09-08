@@ -46,6 +46,24 @@ apply_filters( 'wp_stream_connectors', $classes );
 ***
 
 
+## wp_stream_disable_admin_access
+
+Manually disable Stream from the WP Admin for certain cases, such as, [blocking specific users](https://github.com/wp-stream/stream/wiki/Customizing-who-can-view-and-manage-Stream#managing-stream).
+
+```php
+apply_filters( 'wp_stream_disable_admin_access', false );
+```
+
+**Return:** bool
+
+**Since:** [1.4.0](https://github.com/wp-stream/stream/releases/tag/1.4.0)
+
+**Source file:** classes/class-wp-stream-admin.php
+
+
+***
+
+
 ## wp_stream_record_array
 
 Allows modification of record information just before logging occurs.
