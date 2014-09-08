@@ -52,6 +52,34 @@ apply_filters( 'wp_stream_action_link_url', $url, $record );
 ***
 
 
+### `wp_stream_author_agent_label`
+
+Customize the label used for author agents.
+
+#### Return
+
+**`$label` (string)**
+
+#### Params
+
+**`$label` (string)** The author agent label.
+
+**`$agent` (string)** The author agent slug, such as `wp_cli` or `wp_cron`.
+
+#### Changelog
+
+**Since:** [1.4.4](https://github.com/wp-stream/stream/releases/tag/1.4.4)
+
+**Source file:** classes/class-wp-stream-author.php
+
+```php
+apply_filters( 'wp_stream_author_agent_label', $label, $agent );
+```
+
+
+***
+
+
 ### `wp_stream_check_connector_is_excluded`
 
 Allows excluded connectors to be overridden and registered.
