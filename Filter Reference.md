@@ -93,7 +93,7 @@ Displays an HTML comment in the front-end head to indicate that Stream is activa
 
 #### Params
 
-`$comment` **(string|bool)** HTML comment string. Use an empty string or `FALSE` to disable.
+`$comment` **(string|bool)** String to use as the HTML comment text. Use an empty string or `FALSE` to disable.
 
 #### Changelog
 
