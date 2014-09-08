@@ -4,7 +4,7 @@ Fires just before the Stream list table is registered.
 
 #### Return
 
-**void**
+**(void)**
 
 #### Changelog
 
@@ -26,7 +26,7 @@ Fires after all connectors have been registered.
 
 #### Return
 
-**void**
+**(void)**
 
 #### Params
 
@@ -52,7 +52,7 @@ Fires after the list table is displayed.
 
 #### Return
 
-**void**
+**(void)**
 
 #### Changelog
 
@@ -74,7 +74,7 @@ Allows for the addition of content under a specified column.
 
 #### Return
 
-**void**
+**(void)**
 
 #### Params
 
