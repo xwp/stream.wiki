@@ -78,7 +78,7 @@ Allows for the addition of content under a specified column.
 
 #### Params
 
-**`$item` (object)** - Contents of the row
+**`$item` (object)** - Contents of the row.
 
 #### Changelog
 
