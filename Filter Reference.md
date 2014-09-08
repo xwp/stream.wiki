@@ -73,6 +73,10 @@ apply_filters( 'wp_stream_disable_admin_access', false );
 
 Displays an HTML comment in the front-end head to indicate that Stream is activated, and which version is currently in use.
 
+```html
+<!-- Stream WordPress user activity plugin v2.0.0 -->
+```
+
 #### Return
 
 **(mixed)** HTML comment string or `FALSE` to disable.
