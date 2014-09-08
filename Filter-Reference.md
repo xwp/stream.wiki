@@ -79,7 +79,7 @@ Displays an HTML comment in the front-end head to indicate that Stream is activa
 
 #### Return
 
-**(mixed)** HTML comment string or `FALSE` to disable.
+**(mixed)** HTML comment string. Use an empty string or `FALSE` to disable.
 
 #### Changelog
 
