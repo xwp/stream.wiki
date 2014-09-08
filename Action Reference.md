@@ -28,7 +28,7 @@ Fires after all connectors have been registered.
 
 **void**
 
-### Params
+#### Params
 
 **`$connectors` (array)** - An array of connector slug/label pairs.
 
@@ -76,7 +76,7 @@ Allows for the addition of content under a specified column.
 
 **void**
 
-### Params
+#### Params
 
 **`$item` (object)** - Contents of the row
 
