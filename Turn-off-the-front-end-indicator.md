@@ -1,4 +1,4 @@
-By default, Stream displays a lightweight front-end indicator to show which version of Stream is installed and activated.
+By default, Stream displays a lightweight front-end indicator to show which version is installed and activated.
 
 It's an HTML comment that looks like this:
 
