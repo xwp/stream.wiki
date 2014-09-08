@@ -30,7 +30,7 @@ Fires after all connectors have been registered.
 
 #### Params
 
-**`$connectors` (array)** - An array of connector slug/label pairs.
+**`$connectors` (array)** An array of connector slug/label pairs.
 
 #### Changelog
 
@@ -78,7 +78,7 @@ Allows for the addition of content under a specified column.
 
 #### Params
 
-**`$item` (object)** - Contents of the row.
+**`$item` (object)** Contents of the row.
 
 #### Changelog
 
