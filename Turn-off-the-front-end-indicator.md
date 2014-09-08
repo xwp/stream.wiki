@@ -1,6 +1,6 @@
 By default, Stream displays a lightweight front-end indicator to show that Stream is active and what version is being run.
 
-It looks like this:
+It's an HTML comment that looks like this:
 
 ```html
 <!-- Stream WordPress user activity plugin v2.0.0 -->
