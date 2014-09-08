@@ -1,3 +1,28 @@
+### `wp_stream_account_page_title`
+
+Customize the title of the Stream Account screen.
+
+#### Return
+
+**(void)**
+
+#### Params
+
+**`$admin_page_title` (string)** The title of the admin screen.
+
+#### Changelog
+
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
+
+**Source file:** classes/class-wp-stream-admin.php
+
+```php
+apply_filters( 'wp_stream_account_page_title', $admin_page_title );
+
+
+***
+
+
 ### `wp_stream_check_connector_is_excluded`
 
 Allows excluded connectors to be overridden and registered.
