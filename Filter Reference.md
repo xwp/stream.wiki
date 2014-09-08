@@ -52,7 +52,7 @@ apply_filters( 'wp_stream_action_link_url', $url, $record );
 ***
 
 
-### `wp_stream_author_agent_label`
+### `wp_stream_agent_label`
 
 Customize the label used for author agents.
 
@@ -73,7 +73,7 @@ Customize the label used for author agents.
 **Source file:** classes/class-wp-stream-author.php
 
 ```php
-apply_filters( 'wp_stream_author_agent_label', $label, $agent );
+apply_filters( 'wp_stream_agent_label', $label, $agent );
 ```
 
 
