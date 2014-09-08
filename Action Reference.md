@@ -89,3 +89,63 @@ Allows for the addition of content under a specified column.
 ```php
 do_action( "wp_stream_insert_column_default-{$column_title}", $item );
 ```
+
+
+***
+
+
+### `wp_stream_site_connected`
+
+Fires just after a site has been connected to Stream.
+
+#### Return
+
+**(void)**
+
+#### Params
+
+**`$site_uuid` (string)** The Stream Site UUID that was connected.
+
+**`$api_key` (string)** The Stream API Key that was used to connect.
+
+**`$blog_id` (int)** The ID of the current blog that was connected.
+
+#### Changelog
+
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
+
+**Source file:** classes/class-wp-stream-admin.php
+
+```php
+do_action( 'wp_stream_site_connected', $site_uuid, $api_key, $blog_id );
+```
+
+
+***
+
+
+### `wp_stream_site_disconnected`
+
+Fires just after a site has been disconnected from Stream.
+
+#### Return
+
+**(void)**
+
+#### Params
+
+**`$site_uuid` (string)** The Stream Site UUID that was disconnected.
+
+**`$api_key` (string)** The Stream API Key that was used to disconnect.
+
+**`$blog_id` (int)** The ID of the current blog that was disconnected.
+
+#### Changelog
+
+**Since:** [2.0.0](https://github.com/wp-stream/stream/releases/tag/2.0.0)
+
+**Source file:** classes/class-wp-stream-admin.php
+
+```php
+do_action( 'wp_stream_site_disconnected', $site_uuid, $api_key, $blog_id );
+```
