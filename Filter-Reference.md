@@ -24,6 +24,34 @@ apply_filters( 'wp_stream_account_page_title', $title );
 ***
 
 
+### `wp_stream_action_link_url`
+
+Customize the URL of action links in Stream Settings.
+
+#### Return
+
+**`$url` (string)**
+
+#### Params
+
+**`$url` (string)** The URL of the action link.
+
+**`$record` (object)**
+
+#### Changelog
+
+**Since:** [1.3.0](https://github.com/wp-stream/stream/releases/tag/1.3.0)
+
+**Source file:** connectors/class-wp-stream-connector-settings.php
+
+```php
+apply_filters( 'wp_stream_action_link_url', $url, $record );
+```
+
+
+***
+
+
 ### `wp_stream_check_connector_is_excluded`
 
 Allows excluded connectors to be overridden and registered.
