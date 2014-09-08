@@ -34,8 +34,6 @@ Every Connector registered in Stream must be a child class that inherits from th
 ## Connector Example
 
 ```php
-<?php
-
 class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 
 	/**
@@ -55,9 +53,7 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	 * @var array
 	 */
 	public static $actions = array(
-		'my_plugin_create_thingy',
 		'my_plugin_update_thingy',
-		'my_plugin_create_something',
 		'my_plugin_update_something',
 	);
 
@@ -127,20 +123,48 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	 * @param array $thingy
 	 * @param bool  $is_new
 	 */
-	public static function callback_my_plugin_create_thingy( $thingy, $is_new ) {
+	public static function callback_my_plugin_update_thingy( $thingy, $is_new ) {
 		self::log(
+			// Summary message
 			sprintf(
 				__( '"%1$s" thingy %2$s', 'my-plugin-text-domain' ),
 				$thingy['title'],
 				$is_new ? __( 'created', 'stream' ) : __( 'updated', 'stream' )
 			),
+			// This array is compacted and saved as Stream meta
 			array(
 				'action' => $is_new,
 				'id'     => $thingy['id'],
 				'title'  => $thingy['title'],
 			),
-			$thingy['id'],
+			$thingy['id'], // Object ID
 			'thingy', // Context
+			$is_new ? 'created' : 'updated' // Action
+		);
+	}
+
+	/**
+	 * Track create and update actions on Somethings
+	 *
+	 * @param array $something
+	 * @param bool  $is_new
+	 */
+	public static function callback_my_plugin_update_something( $something, $is_new ) {
+		self::log(
+			// Summary message
+			sprintf(
+				__( '"%1$s" something %2$s', 'my-plugin-text-domain' ),
+				$something['title'],
+				$is_new ? __( 'created', 'stream' ) : __( 'updated', 'stream' )
+			),
+			// This array is compacted and saved as Stream meta
+			array(
+				'action' => $is_new,
+				'id'     => $something['id'],
+				'title'  => $something['title'],
+			),
+			$something['id'], // Object ID
+			'something', // Context
 			$is_new ? 'created' : 'updated' // Action
 		);
 	}
