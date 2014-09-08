@@ -111,6 +111,8 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	 * @return array
 	 */
 	public static function get_action_labels() {
+		// Common action verbs are already translated by Stream,
+		// so we can utilize the Stream text domain
 		return array(
 			'created' => __( 'Created', 'stream' ),
 			'updated' => __( 'Updated', 'stream' ),
