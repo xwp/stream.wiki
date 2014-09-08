@@ -3,7 +3,7 @@
 Allows excluded connectors to be overridden and registered.
 
 #### Return
-`$is_excluded` **(bool)** True if excluded, otherwise false.
+**(bool)** True if excluded, otherwise false.
 
 #### Params
 
@@ -29,7 +29,7 @@ apply_filters( 'wp_stream_check_connector_is_excluded', $is_excluded, $connector
 Allows for adding additional connectors via classes that extend `WP_Stream_Connector`.
 
 #### Return
-`$classes` **(array)** An array of connector class names.
+**(array)** An array of connector class names.
 
 #### Changelog
 
@@ -71,7 +71,7 @@ apply_filters( 'wp_stream_disable_admin_access', false );
 Allows modification of record information just before logging occurs.
 
 #### Return
-`$records` **(array)** An array of record data.
+**(array)** An array of record data.
 
 #### Changelog
 
