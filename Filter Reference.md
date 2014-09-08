@@ -4,9 +4,11 @@ Allows excluded connectors to be overridden and registered.
 
 #### Return
 
-**(bool)** True if excluded, otherwise false.
+**(bool)** `$is_excluded`
 
 #### Params
+
+`$is_excluded` **(bool)** True if excluded, otherwise false.
 
 `$connector` **(string)** The current connector's slug.
 
@@ -31,7 +33,11 @@ Allows for adding additional connectors via classes that extend `WP_Stream_Conne
 
 #### Return
 
-**(array)** An array of connector class names.
+**(array)** `$classes`
+
+#### Params
+
+`$classes` **(array)** An array of connector class names.
 
 #### Changelog
 
@@ -52,6 +58,10 @@ apply_filters( 'wp_stream_connectors', $classes );
 Manually disable Stream from the WP Admin for certain cases, such as, [blocking specific users](https://github.com/wp-stream/stream/wiki/Customizing-who-can-view-and-manage-Stream#managing-stream).
 
 #### Return
+
+**(bool)**
+
+#### Params
 
 **(bool)** True if disabled, otherwise false.
 
@@ -79,7 +89,11 @@ Displays an HTML comment in the front-end head to indicate that Stream is activa
 
 #### Return
 
-**(mixed)** HTML comment string. Use an empty string or `FALSE` to disable.
+**(string|bool)** `$comment`
+
+#### Params
+
+`$comment` **(string|bool)** HTML comment string. Use an empty string or `FALSE` to disable.
 
 #### Changelog
 
@@ -101,7 +115,11 @@ Allows modification of record information just before logging occurs.
 
 #### Return
 
-**(array)** An array of record data.
+**(array)** `$records`
+
+#### Params
+
+`$records` **(array)** An array of record data.
 
 #### Changelog
 
