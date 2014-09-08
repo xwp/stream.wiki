@@ -1,4 +1,4 @@
-## wp_stream_admin_menu_screens
+### `wp_stream_admin_menu_screens`
 
 Fires just before the Stream list table is registered.
 
@@ -20,7 +20,7 @@ do_action( 'wp_stream_admin_menu_screens' );
 ***
 
 
-## wp_stream_after_connectors_registration
+### `wp_stream_after_connectors_registration`
 
 Fires after all connectors have been registered.
 
@@ -46,7 +46,7 @@ do_action( 'wp_stream_after_connectors_registration', $connectors );
 ***
 
 
-## wp_stream_after_list_table
+### `wp_stream_after_list_table`
 
 Fires after the list table is displayed.
 
@@ -68,7 +68,7 @@ do_action( 'wp_stream_after_list_table' );
 ***
 
 
-## wp_stream_insert_column_default-{$column_title}
+### `wp_stream_insert_column_default-{$column_title}`
 
 Allows for the addition of content under a specified column.
 
