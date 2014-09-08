@@ -4,11 +4,11 @@ Customize the title of the Stream Account screen.
 
 #### Return
 
-**`$admin_page_title` (string)**
+**`$title` (string)**
 
 #### Params
 
-**`$admin_page_title` (string)** The title of the Stream Account admin screen.
+**`$title` (string)** The title of the Stream Account admin screen.
 
 #### Changelog
 
@@ -17,7 +17,7 @@ Customize the title of the Stream Account screen.
 **Source file:** classes/class-wp-stream-admin.php
 
 ```php
-apply_filters( 'wp_stream_account_page_title', $admin_page_title );
+apply_filters( 'wp_stream_account_page_title', $title );
 ```
 
 
