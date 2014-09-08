@@ -4,7 +4,7 @@ Allows excluded connectors to be overridden and registered.
 
 #### Return
 
-**(bool)** `$is_excluded`
+`$is_excluded` **(bool)**
 
 #### Params
 
@@ -33,7 +33,7 @@ Allows for adding additional connectors via classes that extend `WP_Stream_Conne
 
 #### Return
 
-**(array)** `$classes`
+`$classes` **(array)**
 
 #### Params
 
@@ -89,7 +89,7 @@ Displays an HTML comment in the front-end head to indicate that Stream is activa
 
 #### Return
 
-**(string|bool)** `$comment`
+`$comment` **(string|bool)**
 
 #### Params
 
@@ -115,7 +115,7 @@ Allows modification of record information just before logging occurs.
 
 #### Return
 
-**(array)** `$records`
+`$records` **(array)**
 
 #### Params
 
