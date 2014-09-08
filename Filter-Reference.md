@@ -18,6 +18,7 @@ Customize the title of the Stream Account screen.
 
 ```php
 apply_filters( 'wp_stream_account_page_title', $admin_page_title );
+```
 
 
 ***
