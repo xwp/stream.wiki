@@ -10,3 +10,4 @@ Welcome to the [Stream](https://wp-stream.com) plugin wiki!
 
 * [Connectors Reference](https://github.com/wp-stream/stream/wiki/Connectors-Reference)
 * [Creating a Custom Connector](https://github.com/wp-stream/stream/wiki/Creating-a-Custom-Connector)
+* [Customizing who can view and manage Stream](https://github.com/wp-stream/stream/wiki/Customizing-who-can-view-and-manage-Stream)
