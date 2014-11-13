@@ -37,14 +37,14 @@ Every Connector registered in Stream must be a child class that inherits from th
 class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 
 	/**
-	 * Connector name/slug.
+	 * Connector name/slug
 	 *
 	 * @var string
 	 */
 	public static $name = 'my_plugin';
 
 	/**
-	 * Actions registered for this connector.
+	 * Actions registered for this connector
 	 *
 	 * These are actions that My Plugin has created, we are defining them here to
 	 * tell Stream to run a callback each time this action is fired so we can
@@ -58,14 +58,14 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	);
 
 	/**
-	 * The minimum version required for My Plugin.
+	 * The minimum version required for My Plugin
 	 *
 	 * @const string
 	 */
 	const PLUGIN_MIN_VERSION = '1.0.0';
 
 	/**
-	 * Display an admin notice if plugin dependencies are not satisfied.
+	 * Display an admin notice if plugin dependencies are not satisfied
 	 *
 	 * If My Plugin does not have the minimum required version number specified
 	 * in the constant above, then Stream will display an admin notice for us.
@@ -124,6 +124,8 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	 *
 	 * @param array $thingy
 	 * @param bool  $is_new
+	 *
+	 * @return void
 	 */
 	public static function callback_my_plugin_update_thingy( $thingy, $is_new ) {
 		self::log(
@@ -150,6 +152,8 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	 *
 	 * @param array $something
 	 * @param bool  $is_new
+	 *
+	 * @return void
 	 */
 	public static function callback_my_plugin_update_something( $something, $is_new ) {
 		self::log(
