@@ -10,5 +10,5 @@ If you want to turn this off, there is a filter available for doing so:
 
 
 ```php
-add_filter( 'wp_stream_frontend_indicator', function() { return false; } );
+add_filter( 'wp_stream_frontend_indicator', '__return_false' );
 ```
