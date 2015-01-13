@@ -14,6 +14,9 @@ WP Stream is designed to track changes being made to your site, which usually in
 
 The only time WP Stream would create a record for a front-end user is if they are logged in and invoking some kind of change to the database such posting a comment or creating a new post (if you have a front-end capability to do so).
 
+###Is there a limit to the number of sites I can connect to WP Stream?
+Not at all! Connect as many sites as you'd like.
+
 ###How is my WordPress activity sent to the WP Stream cloud?
 When an action is performed in the WordPress Admin area, WP Stream makes a summary of that activity in the form of a JSON document which we call a "record". Each record is sent to our API over a secure 128-bit SSL connection.
 
