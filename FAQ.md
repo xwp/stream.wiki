@@ -1,7 +1,7 @@
 ###Do I have to connect my site in order for WP Stream to work?
 Yes, WP Stream always requires a connection because it's a cloud-based service designed to keep a secure and immutable audit trail of the changes being made to your site. Think [New Relic APM](https://newrelic.com/application-monitoring) for WordPress Admin activity.
 
-###Why do I have to connect to WP Stream using my WordPress.com ID?
+###Do I have to connect to WP Stream using my WordPress.com ID?
 
 Yes, the only way to connect to WP Stream is via WordPress.com SSO (single sign-on). This is a security advantage that prevents WP Stream from ever needing to store user passwords. This is similar to other 3rd party sign-on methods such as login with Facebook, Twitter or Google.
 
