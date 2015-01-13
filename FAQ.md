@@ -22,5 +22,8 @@ When an action is performed in the WordPress Admin area, WP Stream makes a summa
 
 Your records can only be saved and viewed using requests made with your unique site identifier (Site ID) and your secret token (API Key). This is why it's important to keep your API Key a secret. You can think of your Site ID as the door and your API Key as the key that unlocks it.
 
+###Can I access my activity records over an non-secure connection?
+No. All connections to our API server require the SSL protocol. We do not allow data to be transmitted in or out of the WP Stream API over non-secure connections.
+
 ###Is there a network-wide view of all WP Stream activity on my multi-site network?
 WP Stream does not currently have this capability. However, this is on the roadmap for a future release.
