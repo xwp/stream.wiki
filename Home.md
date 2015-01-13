@@ -1,4 +1,4 @@
-Welcome to the [Stream](https://wp-stream.com) plugin wiki!
+Welcome to the [WP Stream](https://wp-stream.com) plugin wiki!
 
 Have questions? Be sure to visit our [FAQ page](https://github.com/wp-stream/stream/wiki/FAQ).
 
