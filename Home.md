@@ -1,5 +1,7 @@
 Welcome to the [Stream](https://wp-stream.com) plugin wiki!
 
+Have questions? Be sure to visit our [FAQ](https://github.com/wp-stream/stream/wiki/FAQ) page.
+
 ### Developer API
 
 * [Action Reference](https://github.com/wp-stream/stream/wiki/Action-Reference)
