@@ -17,7 +17,7 @@ The only time WP Stream would create a record for a front-end user is if they ar
 ###How is my WordPress activity sent to the WP Stream cloud?
 When an action is performed in the WordPress Admin area, WP Stream makes a summary of that activity in the form of a JSON document which we call a "record". Each record is sent to our API over a secure 128-bit SSL connection.
 
-Your records can only be saved and viewed using your unique site identifier (Site ID) and secret token (API Key). It's important to keep your API Key a secret. You can think of your Site ID as the door and your API Key as the key that unlocks it.
+Your records can only be saved and viewed using requests made with your unique site identifier (Site ID) and your secret token (API Key). This is why it's important to keep your API Key a secret. You can think of your Site ID as the door and your API Key as the key that unlocks it.
 
 ###Is there a network-wide view of all WP Stream activity on my multi-site network?
 WP Stream does not currently have this capability. However, this is on the roadmap for a future release.
