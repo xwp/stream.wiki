@@ -17,6 +17,13 @@ The only time WP Stream would create a record for a front-end user is if they ar
 ###Is there a limit to the number of sites I can connect to WP Stream?
 Not at all! Connect as many sites as you'd like.
 
+###Can I store my site activity locally in the WordPress database?
+No, WP Stream does not allow for records to be stored in the WordPress MySQL database.
+
+There are several reasons for this, but generally speaking, it's not wise to store large amounts of activity logs in a content database for performance reasons and for security reasons because it prevents activity from being immutable.
+
+The primary job of the content database should just be for serving up content to visitors as fast as possible. Bloating it with logs only creates more for it to deal with. MySQL also has performance limitations when it comes to running complex queries on large data sets.
+
 ###How is my WordPress activity sent to the WP Stream cloud?
 When an action is performed in the WordPress Admin area, WP Stream makes a summary of that activity in the form of a JSON document which we call a "record". Each record is sent to our API over a secure 128-bit SSL connection.
 
