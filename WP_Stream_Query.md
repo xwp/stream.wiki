@@ -80,6 +80,31 @@ $query = wp_stream_query( array( 'date_after' => '2015-01-01T11:30:00+00:00' ) )
 $query = wp_stream_query( array( 'date_before' => '2015-01-31T11:30:00+00:00' ) );
 ```
 
+## IP Address
+Show records associated with certain IP addresses.
+
+ * **`ip`** _(string)_ - An IP address.
+ * **`ip__in`** _(array)_ - An array of IP addresses.
+ * **`ip__not_in`** _(array)_ - An array of IP addresses.
+
+**Show records that came from an IP address**
+
+```php
+$query = wp_stream_query( array( 'ip' => '192.168.0.1' ) );
+```
+
+**Show records that came from multiple IP addresses**
+
+```php
+$query = wp_stream_query( array( 'ip__in' => array( '192.168.0.1', '127.0.0.1' ) ) );
+```
+
+**Exclude records that came from multiple IP addresses**
+
+```php
+$query = wp_stream_query( array( 'ip__not_in' => array( '192.168.0.2', '127.0.0.2' ) ) );
+```
+
 ### Search
 
  * **`search`** _(string)_ - A search word or phrase.
