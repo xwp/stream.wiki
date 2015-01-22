@@ -111,6 +111,45 @@ $records = wp_stream_query( array( 'ip__in' => array( '192.168.0.1', '127.0.0.1'
 $records = wp_stream_query( array( 'ip__not_in' => array( '192.168.0.2', '127.0.0.2' ) ) );
 ```
 
+## Connector
+Show records associated with certain connectors.
+
+ * **`connector`** _(string)_ - A connectors name.
+ * **`connector__in`** _(array)_ - An array of connector names.
+ * **`connector__not_in`** _(array)_ - An array of connector names.
+
+**Show records of a specific connector**
+
+```php
+$records = wp_stream_query( array( 'connector' => 'widgets' ) );
+```
+
+## Context
+Show records associated with certain contexts.
+
+ * **`context`** _(string)_ - A context name.
+ * **`context__in`** _(array)_ - An array of context names.
+ * **`context__not_in`** _(array)_ - An array of context names.
+
+**Show records of a specific context**
+
+```php
+$records = wp_stream_query( array( 'context' => 'sidebar-1' ) );
+```
+
+## Action
+Show records associated with certain actions.
+
+ * **`action`** _(string)_ - An action name.
+ * **`action__in`** _(array)_ - An array of action names.
+ * **`action__not_in`** _(array)_ - An array of action names.
+
+**Show records of a specific action**
+
+```php
+$records = wp_stream_query( array( 'action' => 'updated' ) );
+```
+
 ### Search
 
  * **`search`** _(string)_ - A search word or phrase.
