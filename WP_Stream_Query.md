@@ -13,37 +13,37 @@ Show records associated with certain author.
 **Show records for one author**
 
 ```php
-$query = wp_stream_query( array( 'author' => 1 ) );
+$records =  wp_stream_query( array( 'author' => 1 ) );
 ```
 
 **Show records for multiple authors**
 
 ```php
-$query = wp_stream_query( array( 'author__in' => array( 1, 2, 3 ) ) );
+$records =  wp_stream_query( array( 'author__in' => array( 1, 2, 3 ) ) );
 ```
 
 **Exclude records from certain authors**
 
 ```php
-$query = wp_stream_query( array( 'author__not_in' => array( 4, 5, 6 ) ) );
+$records =  wp_stream_query( array( 'author__not_in' => array( 4, 5, 6 ) ) );
 ```
 
 **Show records from authors belonging to a certain role**
 
 ```php
-$query = wp_stream_query( array( 'author_role' => 'editor' ) );
+$records =  wp_stream_query( array( 'author_role' => 'editor' ) );
 ```
 
 **Show records from authors belonging to certain roles**
 
 ```php
-$query = wp_stream_query( array( 'author_role__in' => array( 'administrator', 'editor' ) ) );
+$records =  wp_stream_query( array( 'author_role__in' => array( 'administrator', 'editor' ) ) );
 ```
 
 **Exclude records from authors belonging to certain roles**
 
 ```php
-$query = wp_stream_query( array( 'author_role__not_in' => array( 'contributor', 'subscriber' ) ) );
+$records =  wp_stream_query( array( 'author_role__not_in' => array( 'contributor', 'subscriber' ) ) );
 ```
 
 ### Date
@@ -59,25 +59,25 @@ Read more about [Date Formatting](http://php.net/manual/en/function.date.php) in
 **Show records from a specific date**
 
 ```php
-$query = wp_stream_query( array( 'date' => '2015-01-22' ) );
+$records =  wp_stream_query( array( 'date' => '2015-01-22' ) );
 ```
 
 **Show records from a specific date range**
 
 ```php
-$query = wp_stream_query( array( 'date_from' => '2015-01-01', 'date_to' => '2015-01-31' ) );
+$records =  wp_stream_query( array( 'date_from' => '2015-01-01', 'date_to' => '2015-01-31' ) );
 ```
 
 **Show records after a specific datetime**
 
 ```php
-$query = wp_stream_query( array( 'date_after' => '2015-01-01T11:30:00+00:00' ) );
+$records =  wp_stream_query( array( 'date_after' => '2015-01-01T11:30:00+00:00' ) );
 ```
 
 **Show records before a specific datetime**
 
 ```php
-$query = wp_stream_query( array( 'date_before' => '2015-01-31T11:30:00+00:00' ) );
+$records =  wp_stream_query( array( 'date_before' => '2015-01-31T11:30:00+00:00' ) );
 ```
 
 ## IP Address
@@ -90,19 +90,19 @@ Show records associated with certain IP addresses.
 **Show records that came from an IP address**
 
 ```php
-$query = wp_stream_query( array( 'ip' => '192.168.0.1' ) );
+$records =  wp_stream_query( array( 'ip' => '192.168.0.1' ) );
 ```
 
 **Show records that came from multiple IP addresses**
 
 ```php
-$query = wp_stream_query( array( 'ip__in' => array( '192.168.0.1', '127.0.0.1' ) ) );
+$records =  wp_stream_query( array( 'ip__in' => array( '192.168.0.1', '127.0.0.1' ) ) );
 ```
 
 **Exclude records that came from multiple IP addresses**
 
 ```php
-$query = wp_stream_query( array( 'ip__not_in' => array( '192.168.0.2', '127.0.0.2' ) ) );
+$records =  wp_stream_query( array( 'ip__not_in' => array( '192.168.0.2', '127.0.0.2' ) ) );
 ```
 
 ### Search
@@ -113,7 +113,7 @@ $query = wp_stream_query( array( 'ip__not_in' => array( '192.168.0.2', '127.0.0.
 **Show records that have these words in the summary**
 
 ```php
-$query = wp_stream_query( array( 'search' => 'plugin deactivated' ) );
+$records =  wp_stream_query( array( 'search' => 'plugin deactivated' ) );
 ```
 
 ### Records
