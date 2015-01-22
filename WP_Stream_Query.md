@@ -169,16 +169,10 @@ $records = wp_stream_query( array( 'search' => 'plugin deactivated' ) );
 
 ### Pagination
 
- * **`records_per_page`** _(int)_ - Defaults to the `posts_per_page` setting in WordPress.
- * **`paged`** _(int)_ - Which page number to return results for. Defaults to `1`.
+ * **`records_per_page`** _(int)_ - The number of records to display on each page. Defaults to the `posts_per_page` setting in WordPress.
+ * **`paged`** _(int)_ - Which page number to show results for. Defaults to `1`.
 
 ### Order
 
  * **`order`** _(string)_ - The direction in which to order the records. Defaults to `desc`.
  * **`order_by`** _(string)_ - What field to order the records by. Defaults to `date`.
-
-### Other
-
- * **`meta`** _()_ - 
- * **`aggregations`** _()_ - 
- * **`fields`** _()_ - 
