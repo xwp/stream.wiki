@@ -48,11 +48,11 @@ $query = wp_stream_query( array( 'author_role__not_in' => array( 'contributor', 
 
 ### Date
 
- * **`date`** _(string)_ - Use the `Y-m-d` format.
- * **`date_from`** _(string)_ - Use the `Y-m-d` format.
- * **`date_to`** _(string)_ - Use the `Y-m-d` format.
- * **`date_after`** _(string)_ - Use the `c` format.
- * **`date_before`** _(string)_ - Use the `c` format.
+ * **`date`** _(string)_ - A date in `Y-m-d` format.
+ * **`date_from`** _(string)_ - A date in `Y-m-d` format.
+ * **`date_to`** _(string)_ - A date in `Y-m-d` format.
+ * **`date_after`** _(string)_ - A datetime in `c` format.
+ * **`date_before`** _(string)_ - A datetime in `c` format.
 
 Read more about [Date Formatting](http://php.net/manual/en/function.date.php) in the PHP docs.
 
@@ -84,6 +84,12 @@ $query = wp_stream_query( array( 'date_before' => '2015-01-31T11:30:00+00:00' ) 
 
  * **`search`** _(string)_ - A search word or phrase.
  * **`search_field`** _(string)_ - Which field should be searched. Defaults to `summary`.
+
+**Show records that have these words in the summary**
+
+```php
+$query = wp_stream_query( array( 'search' => 'awesome sauce' ) );
+```
 
 ### Records
 
