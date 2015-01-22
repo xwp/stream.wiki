@@ -2,7 +2,7 @@
 
 You can use the `wp_stream_query()` helper function to query a custom set of records.
 
-This function accepts one argument, an array of search parameters.
+This function accepts one argument, an array of query parameters.
 
 ## Query Parameters
 
