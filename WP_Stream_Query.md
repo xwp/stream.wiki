@@ -13,51 +13,75 @@ Show records associated with certain author.
 **Show records for one author**
 
 ```php
-$query = wp_stream_query( array( 'author' = 1 ) );
+$query = wp_stream_query( array( 'author' => 1 ) );
 ```
 
 **Show records for multiple authors**
 
 ```php
-$query = wp_stream_query( array( 'author__in' = array( 1, 2, 3 ) ) );
+$query = wp_stream_query( array( 'author__in' => array( 1, 2, 3 ) ) );
 ```
 
 **Exclude records from certain authors**
 
 ```php
-$query = wp_stream_query( array( 'author__not_in' = array( 4, 5, 6 ) ) );
+$query = wp_stream_query( array( 'author__not_in' => array( 4, 5, 6 ) ) );
 ```
 
 **Show records from authors belonging to a certain role**
 
 ```php
-$query = wp_stream_query( array( 'author_role' = 'editor' ) );
+$query = wp_stream_query( array( 'author_role' => 'editor' ) );
 ```
 
 **Show records from authors belonging to certain roles**
 
 ```php
-$query = wp_stream_query( array( 'author_role__in' = array( 'administrator', 'editor' ) ) );
+$query = wp_stream_query( array( 'author_role__in' => array( 'administrator', 'editor' ) ) );
 ```
 
 **Exclude records from authors belonging to certain roles**
 
 ```php
-$query = wp_stream_query( array( 'author_role__not_in' = array( 'contributor', 'subscriber' ) ) );
+$query = wp_stream_query( array( 'author_role__not_in' => array( 'contributor', 'subscriber' ) ) );
+```
+
+### Date
+
+ * **`date`** _(string)_ - Use the `Y-m-d` format
+ * **`date_from`** _(string)_ - Use the `Y-m-d` format
+ * **`date_to`** _(string)_ - Use the `Y-m-d` format
+ * **`date_after`** _(string)_ - Use the `c` format
+ * **`date_before`** _(string)_ - Use the `c` format 
+
+**Show records from a specific date**
+
+```php
+$query = wp_stream_query( array( 'date' => '2015-01-22' ) );
+```
+
+**Show records from a specific date range**
+
+```php
+$query = wp_stream_query( array( 'date_from' => '2015-01-01', 'date_to' => '2015-01-31' ) );
+```
+
+**Show records after a specific datetime**
+
+```php
+$query = wp_stream_query( array( 'date_after' => '2015-01-01T11:30:00+00:00' ) );
+```
+
+**Show records before a specific datetime**
+
+```php
+$query = wp_stream_query( array( 'date_before' => '2015-01-31T11:30:00+00:00' ) );
 ```
 
 ### Search
 
 search
 search_field
-
-### Date
-
- * date
- * date_from
- * date_to
- * date_after
- * date_before
 
 ### Records
 
