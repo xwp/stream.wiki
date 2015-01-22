@@ -4,7 +4,7 @@ You can use the `wp_stream_query()` helper function to query a custom set of rec
 
 This function accepts one argument, an array of search parameters.
 
-## Search Parameters
+## Query Parameters
 
 ### Author
 Get records associated with certain authors.
