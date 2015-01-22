@@ -1,6 +1,12 @@
-## Args
+## Functions
 
-## Author
+You can use the `wp_stream_query()` helper function to query a custom set of records.
+
+This function accepts one argument, an array of search parameters.
+
+## Search Parameters
+
+### Author
 Show records associated with certain author.
 
  * **`author`** _(int)_ - A user ID.
