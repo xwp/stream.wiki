@@ -7,7 +7,7 @@ This function accepts one argument, an array of search parameters.
 ## Search Parameters
 
 ### Author
-Show records associated with certain author.
+Get records associated with certain authors.
 
  * **`author`** _(int)_ - A user ID.
  * **`author__in`** _(array)_ - An array of user IDs.
@@ -16,37 +16,37 @@ Show records associated with certain author.
  * **`author_role__in`** _(array)_ - An array of user role names.
  * **`author_role__not_in`** _(array)_ - An array of user role names.
 
-**Show records for one author**
+**Get records for one author**
 
 ```php
 $records = wp_stream_query( array( 'author' => 1 ) );
 ```
 
-**Show records for multiple authors**
+**Get records for multiple authors**
 
 ```php
 $records = wp_stream_query( array( 'author__in' => array( 1, 2, 3 ) ) );
 ```
 
-**Exclude records from certain authors**
+**Get records excluding certain authors**
 
 ```php
 $records = wp_stream_query( array( 'author__not_in' => array( 4, 5, 6 ) ) );
 ```
 
-**Show records from authors belonging to a certain role**
+**Get records from authors belonging to a certain role**
 
 ```php
 $records = wp_stream_query( array( 'author_role' => 'editor' ) );
 ```
 
-**Show records from authors belonging to certain roles**
+**Get records from authors belonging to certain roles**
 
 ```php
 $records = wp_stream_query( array( 'author_role__in' => array( 'administrator', 'editor' ) ) );
 ```
 
-**Exclude records from authors belonging to certain roles**
+**Get records from authors not belonging to certain roles**
 
 ```php
 $records = wp_stream_query( array( 'author_role__not_in' => array( 'contributor', 'subscriber' ) ) );
@@ -62,89 +62,89 @@ $records = wp_stream_query( array( 'author_role__not_in' => array( 'contributor'
 
 Read more about [Date Formatting](http://php.net/manual/en/function.date.php) in the PHP docs.
 
-**Show records from a specific date**
+**Get records from a specific date**
 
 ```php
 $records = wp_stream_query( array( 'date' => '2015-01-22' ) );
 ```
 
-**Show records from a specific date range**
+**Get records from a specific date range**
 
 ```php
 $records = wp_stream_query( array( 'date_from' => '2015-01-01', 'date_to' => '2015-01-31' ) );
 ```
 
-**Show records after a specific datetime**
+**Get records after a specific datetime**
 
 ```php
 $records = wp_stream_query( array( 'date_after' => '2015-01-01T11:30:00+00:00' ) );
 ```
 
-**Show records before a specific datetime**
+**Get records before a specific datetime**
 
 ```php
 $records = wp_stream_query( array( 'date_before' => '2015-01-31T11:30:00+00:00' ) );
 ```
 
 ## IP Address
-Show records associated with certain IP addresses.
+Get records associated with certain IP addresses.
 
  * **`ip`** _(string)_ - An IP address.
  * **`ip__in`** _(array)_ - An array of IP addresses.
  * **`ip__not_in`** _(array)_ - An array of IP addresses.
 
-**Show records that came from an IP address**
+**Get records that came from an IP address**
 
 ```php
 $records = wp_stream_query( array( 'ip' => '192.168.0.1' ) );
 ```
 
-**Show records that came from multiple IP addresses**
+**Get records that came from certain IP addresses**
 
 ```php
 $records = wp_stream_query( array( 'ip__in' => array( '192.168.0.1', '127.0.0.1' ) ) );
 ```
 
-**Exclude records that came from multiple IP addresses**
+**Get records that did not come from certain IP addresses**
 
 ```php
 $records = wp_stream_query( array( 'ip__not_in' => array( '192.168.0.2', '127.0.0.2' ) ) );
 ```
 
 ## Connector
-Show records associated with certain connectors.
+Get records associated with certain connectors.
 
  * **`connector`** _(string)_ - A connectors name.
  * **`connector__in`** _(array)_ - An array of connector names.
  * **`connector__not_in`** _(array)_ - An array of connector names.
 
-**Show records of a specific connector**
+**Get records of a specific connector**
 
 ```php
 $records = wp_stream_query( array( 'connector' => 'widgets' ) );
 ```
 
 ## Context
-Show records associated with certain contexts.
+Get records associated with certain contexts.
 
  * **`context`** _(string)_ - A context name.
  * **`context__in`** _(array)_ - An array of context names.
  * **`context__not_in`** _(array)_ - An array of context names.
 
-**Show records of a specific context**
+**Get records of a specific context**
 
 ```php
 $records = wp_stream_query( array( 'context' => 'sidebar-1' ) );
 ```
 
 ## Action
-Show records associated with certain actions.
+Get records associated with certain actions.
 
  * **`action`** _(string)_ - An action name.
  * **`action__in`** _(array)_ - An array of action names.
  * **`action__not_in`** _(array)_ - An array of action names.
 
-**Show records of a specific action**
+**Get records of a specific action**
 
 ```php
 $records = wp_stream_query( array( 'action' => 'updated' ) );
@@ -155,7 +155,7 @@ $records = wp_stream_query( array( 'action' => 'updated' ) );
  * **`search`** _(string)_ - A search word or phrase.
  * **`search_field`** _(string)_ - Which field should be searched. Defaults to `summary`.
 
-**Show records that have these words in the summary**
+**Get records that have these words in the summary**
 
 ```php
 $records = wp_stream_query( array( 'search' => 'plugin deactivated' ) );
