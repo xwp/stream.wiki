@@ -54,6 +54,8 @@ $query = wp_stream_query( array( 'author_role__not_in' => array( 'contributor', 
  * **`date_after`** _(string)_ - Use the `c` format
  * **`date_before`** _(string)_ - Use the `c` format 
 
+Read more about [Date Formatting](http://php.net/manual/en/function.date.php) in the PHP docs.
+
 **Show records from a specific date**
 
 ```php
