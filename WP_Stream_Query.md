@@ -88,27 +88,27 @@ $query = wp_stream_query( array( 'date_before' => '2015-01-31T11:30:00+00:00' ) 
 **Show records that have these words in the summary**
 
 ```php
-$query = wp_stream_query( array( 'search' => 'awesome sauce' ) );
+$query = wp_stream_query( array( 'search' => 'plugin deactivated' ) );
 ```
 
 ### Records
 
- * record
- * record__in
- * record__not_in
+ * **`record`** _(string)_ - A record UUID.
+ * **`record__in`** _(array)_ - An array or record UUIDs.
+ * **`record__not_in`** _(array)_ - An array or record UUIDs.
 
 ### Pagination
 
- * records_per_page
- * paged
+ * **`records_per_page`** _(int)_ - Defaults to the `posts_per_page` setting in WordPress.
+ * **`paged`** _(int)_ - Which page number to return results for. Defaults to `1`.
 
 ### Order
 
- * order
- * order_by
+ * **`order`** _(string)_ - The direction in which to order the records. Defaults to `desc`.
+ * **`order_by`** _(string)_ - What field to order the records by. Defaults to `date`.
 
 ### Other
 
- * meta
- * aggregations
- * fields
+ * **`meta`** _()_ - 
+ * **`aggregations`** _()_ - 
+ * **`fields`** _()_ - 
