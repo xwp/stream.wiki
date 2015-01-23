@@ -1,8 +1,23 @@
-## Functions
+## How To
+
+### Using the helper function
 
 You can use the `wp_stream_query()` helper function to query a custom set of records.
 
 This function accepts one argument, an array of query parameters.
+
+## Using the WP-CLI command
+
+Since 2.0.3 Stream has a custom WP-CLI command available for querying records via the command line.
+
+The `query` subcommand can accept any query parameter as an argument.
+
+**Examples**
+
+```bash
+wp stream query --author_role__not_in=administrator --date_after=2015-01-01T12:00:00
+wp stream query --author=1 --action=login --records_per_page=50 --fields=created
+```
 
 ## Query Parameters
 
@@ -54,11 +69,11 @@ $records = wp_stream_query( array( 'author_role__not_in' => array( 'contributor'
 
 ### Date
 
- * **`date`** _(string)_ - A date in `Y-m-d` format.
- * **`date_from`** _(string)_ - A date in `Y-m-d` format.
- * **`date_to`** _(string)_ - A date in `Y-m-d` format.
- * **`date_after`** _(string)_ - A datetime in `c` format.
- * **`date_before`** _(string)_ - A datetime in `c` format.
+ * **`date`** _(string)_ - A datetime string in `Y-m-d` format.
+ * **`date_from`** _(string)_ - A datetime string in `Y-m-d` format.
+ * **`date_to`** _(string)_ - A datetime string in `Y-m-d` format.
+ * **`date_after`** _(string)_ - A datetime string in `Y-m-d` or `c` formats.
+ * **`date_before`** _(string)_ - A datetime string in `Y-m-d` or `c` formats.
 
 Read more about [Date Formatting](http://php.net/manual/en/function.date.php) in the PHP docs.
 
@@ -77,13 +92,13 @@ $records = wp_stream_query( array( 'date_from' => '2015-01-01', 'date_to' => '20
 **Get records after a specific datetime**
 
 ```php
-$records = wp_stream_query( array( 'date_after' => '2015-01-01T11:30:00+00:00' ) );
+$records = wp_stream_query( array( 'date_after' => '2015-01-01T19:30:00+00:00' ) );
 ```
 
-**Get records before a specific datetime**
+**Get records before a specific date**
 
 ```php
-$records = wp_stream_query( array( 'date_before' => '2015-01-31T11:30:00+00:00' ) );
+$records = wp_stream_query( array( 'date_before' => '2015-01-31' ) );
 ```
 
 ## IP Address
