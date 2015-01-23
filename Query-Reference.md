@@ -67,12 +67,12 @@ The default `fields` output is:
 
  * **`created`**
  * **`ip`**
- * **'author'**
- * **'author_meta.user_login'**
- * **'author_role'**
- * **'summary'**
+ * **`author`**
+ * **`author_meta.user_login`**
+ * **`author_role`**
+ * **`summary`**
 
-Notice that you can get specific fields within object fields using a `.` (dot).
+Notice that you can get specific fields from within an object field by using a `.` (dot).
 
 ## Query Parameters
 
