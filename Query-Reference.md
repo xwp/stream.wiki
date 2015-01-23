@@ -166,6 +166,18 @@ Get records associated with certain connectors.
 $records = wp_stream_query( array( 'connector' => 'widgets' ) );
 ```
 
+**Get records of multiple connectors**
+
+```php
+$records = wp_stream_query( array( 'connector__in' => array( 'widgets', 'posts', 'users' ) ) );
+```
+
+**Get records not of certain connectors**
+
+```php
+$records = wp_stream_query( array( 'connector__not_in' => array( 'menus', 'installer' ) ) );
+```
+
 ## Context
 Get records associated with certain contexts.
 
@@ -179,6 +191,18 @@ Get records associated with certain contexts.
 $records = wp_stream_query( array( 'context' => 'sidebar-1' ) );
 ```
 
+**Get records of multiple contexts**
+
+```php
+$records = wp_stream_query( array( 'context__in' => array( 'plugins', 'sessions', 'post' ) ) );
+```
+
+**Get records not of certain contexts**
+
+```php
+$records = wp_stream_query( array( 'context__not_in' => array( 'page', 'themes' ) ) );
+```
+
 ## Action
 Get records associated with certain actions.
 
@@ -190,6 +214,18 @@ Get records associated with certain actions.
 
 ```php
 $records = wp_stream_query( array( 'action' => 'updated' ) );
+```
+
+**Get records of multiple actions**
+
+```php
+$records = wp_stream_query( array( 'action__in' => array( 'created', 'trashed', 'deactivated' ) ) );
+```
+
+**Get records not of certain actions**
+
+```php
+$records = wp_stream_query( array( 'action__not_in' => array( 'login', 'logout', 'sorted' ) ) );
 ```
 
 ### Search
@@ -214,7 +250,25 @@ $records = wp_stream_query( array( 'search' => 'plugin deactivated' ) );
  * **`records_per_page`** _(int)_ - The number of records to display on each page. Defaults to the `posts_per_page` setting in WordPress.
  * **`paged`** _(int)_ - Which page number to show results for. Defaults to `1`.
 
+**Get the latest 25 records**
+
+```php
+$records = wp_stream_query( array( 'records_per_page' => 25 ) );
+```
+
 ### Order
 
  * **`order`** _(string)_ - The direction in which to order the records. Defaults to `desc`.
- * **`order_by`** _(string)_ - What field to order the records by. Defaults to `date`.
+ * **`orderby`** _(string)_ - What field to order the records by. Defaults to `date`.
+
+**Get the latest records ordered by connector**
+
+```php
+$records = wp_stream_query( array( 'orderby' => 'connector', 'order' => 'asc' ) );
+```
+
+**Get the latest records ordered by author role**
+
+```php
+$records = wp_stream_query( array( 'orderby' => 'author_role', 'order' => 'asc' ) );
+```
