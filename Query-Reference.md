@@ -38,7 +38,6 @@ $args = array(
 	'records_per_page' => 50,
 	'author'           => 1,
 	'date_after'       => '2015-01-01',
-	'fields'           => 'summary',
 );
 $records = wp_stream_query( $args );
 
@@ -47,7 +46,7 @@ foreach ( $records as $record ) {
 }
 ```
 
-The above example will output 50 lines of record summaries.
+The above example will output 50 lines of record summaries that were authored by user ID `1` after January 1st, 2015.
 
 ## Query Parameters
 
