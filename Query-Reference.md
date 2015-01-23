@@ -1,4 +1,4 @@
-## How To
+## How To Query Records
 
 ### Using the query helper function
 
