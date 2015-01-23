@@ -54,7 +54,7 @@ Get records associated with certain authors.
  * **`author`** _(int)_ - A user ID.
  * **`author__in`** _(array)_ - An array of user IDs.
  * **`author__not_in`** _(array)_ - An array of user IDs.
- * **`author_role`** _(string)_ - A user role name (not the label).
+ * **`author_role`** _(string)_ - A user role name (**not** the label).
  * **`author_role__in`** _(array)_ - An array of user role names.
  * **`author_role__not_in`** _(array)_ - An array of user role names.
 
