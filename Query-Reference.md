@@ -8,30 +8,26 @@ The Stream query will return an `array` of record `objects`.
 
 Each record `object` contains these fields:
 
- * **`type`**
- * **`site_id`**
- * **`blog_id`**
- * **`object_id`**
- * **`author`**
- * **`author_role`**
- * **`visibility`**
- * **`ip`**
- * **`created`**
- * **`summary`**
- * **``**
- * **``**
- * **``**
- * **``**
- * **``**
- * **``**
+ * **`ID`** _(string)_ - The record UUID.
+ * **`created`** _(string)_ - The datetime string of when the record was created.
+ * **`site_id`** _(int)_ - The network site ID.
+ * **`blog_id`** _(int)_ - The blog ID on the network.
+ * **`object_id`** _(int)_ - ID of the object the record pertains to.
+ * **`author`** _(int)_ - The user ID of the record author.
+ * **`author_role`** _(string)_ - The user role of the record author.
+ * **`summary`** _(string)_ - A summary of the record activity.
+ * **`connector`** _(string)_ - The connector associated with the record.
+ * **`context`** _(string)_ - The context associated with the record.
+ * **`action`** _(string)_ - The action associated with the record.
+ * **`ip`** _(string)_ - The IP address of the record author.
+ * **`author_meta`** _(object)_ - An `object` of `strings` containing additional author fields.
+ * **`stream_meta`** _(object)_ - An `object` of `strings` containing additional record fields.
 
 ### Usage
 
-You can use the `wp_stream_query()` helper function to query a custom set of records. This function accepts one argument, an array of query parameters.
+You can use the `wp_stream_query()` helper function to query a custom set of records. This function accepts one argument, an `array` of [query parameters](https://github.com/wp-stream/stream/wiki/Query-Reference#query-parameters).
 
-This function will return an _array_ of record _objects_.
-
-Once you have queried a set of results
+After you have queried a set of results, you can access the data of each record using a basic `foreach` loop.
 
 **Example:**
 
@@ -39,7 +35,7 @@ Once you have queried a set of results
 $args = array(
 	'records_per_page' => 50,
 	'author'           => 1,
-	
+	'date_after'       => '2015-01-01',	
 );
 $records = wp_stream_query( $args );
 
