@@ -63,7 +63,7 @@ $ wp stream query --author_role__not_in=administrator --date_after=2015-01-01T12
 $ wp stream query --author=1 --action=login --records_per_page=50 --fields=created --order=asc
 ```
 
-The default `fields` output is:
+If the `fields` argument is not provided the default output will be:
 
  * **`created`**
  * **`ip`**
