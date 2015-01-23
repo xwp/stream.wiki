@@ -2,7 +2,7 @@
 
 `WP_Stream_Query` is a class defined in `classes/class-wp-stream-query.php` and in many ways is similar to [`WP_Query`](http://codex.wordpress.org/Class_Reference/WP_Query) except it deals only with fetching activity records from WP Stream, not WordPress content.
 
-### Return
+### Return Values
 
 The Stream query will return an `array` of record `objects`.
 
