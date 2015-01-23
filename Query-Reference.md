@@ -37,7 +37,8 @@ After you have queried a set of results, you can access the data of each record 
 $args = array(
 	'records_per_page' => 50,
 	'author'           => 1,
-	'date_after'       => '2015-01-01',	
+	'date_after'       => '2015-01-01',
+	'fields'           => 'summary',
 );
 $records = wp_stream_query( $args );
 
@@ -45,6 +46,8 @@ foreach ( $records as $record ) {
 	echo $record->summary . '<br>';
 }
 ```
+
+The above example will output 50 lines of record summaries.
 
 ## Query Parameters
 
