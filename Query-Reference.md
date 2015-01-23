@@ -72,7 +72,7 @@ The default `fields` output is:
  * **'author_role'**
  * **'summary'**
 
-Notice that you can retrieve specific fields from within the `author_meta` object using a `.` (dot).
+Notice that you can get specific fields within object fields using a `.` (dot).
 
 ## Query Parameters
 
