@@ -21,7 +21,7 @@ $ wp stream query --author_role__not_in=administrator --date_after=2015-01-01T12
 $ wp stream query --author=1 --action=login --records_per_page=50 --fields=created --order=asc
 ```
 
-## Available Parameters
+## Available Query Parameters
 
 ### Author
 Get records associated with certain authors.
