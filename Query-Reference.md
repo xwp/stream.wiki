@@ -1,12 +1,12 @@
 ## How To
 
-### Using the helper function
+### Using the query helper function
 
 You can use the `wp_stream_query()` helper function to query a custom set of records.
 
 This function accepts one argument, an array of query parameters.
 
-## Using the WP-CLI command
+### Using the WP-CLI command
 
 Since 2.0.3 Stream has a custom WP-CLI command available for querying records via the command line.
 
