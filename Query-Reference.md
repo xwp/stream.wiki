@@ -2,9 +2,36 @@
 
 `WP_Stream_Query` is a class defined in `classes/class-wp-stream-query.php` and in many ways is similar to [`WP_Query`](http://codex.wordpress.org/Class_Reference/WP_Query) except it deals only with fetching activity records from WP Stream, not WordPress content.
 
+### Return
+
+The Stream query will return an `array` of record `objects`.
+
+Each record `object` contains these fields:
+
+ * **`type`**
+ * **`site_id`**
+ * **`blog_id`**
+ * **`object_id`**
+ * **`author`**
+ * **`author_role`**
+ * **`visibility`**
+ * **`ip`**
+ * **`created`**
+ * **`summary`**
+ * **``**
+ * **``**
+ * **``**
+ * **``**
+ * **``**
+ * **``**
+
 ### Usage
 
 You can use the `wp_stream_query()` helper function to query a custom set of records. This function accepts one argument, an array of query parameters.
+
+This function will return an _array_ of record _objects_.
+
+Once you have queried a set of results
 
 **Example:**
 
