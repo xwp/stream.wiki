@@ -7,6 +7,7 @@ Have questions? Be sure to visit our [FAQ page](https://github.com/wp-stream/str
 * [Action Reference](https://github.com/wp-stream/stream/wiki/Action-Reference)
 * [Filter Reference](https://github.com/wp-stream/stream/wiki/Filter-Reference)
 * [Function Reference](https://github.com/wp-stream/stream/wiki/Function-Reference)
+* [Query Reference](https://github.com/wp-stream/stream/wiki/Query-Reference)
 
 ### Connectors
 
