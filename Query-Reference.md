@@ -10,7 +10,7 @@ This function accepts one argument, an array of query parameters.
 
 Since version `2.0.3` there is a custom WP-CLI command available for querying records via the command line.
 
-The `query` subcommand can accept any query parameter as an argument.
+The `query` subcommand can accept any `WP_Stream_Query` parameter as an argument.
 
 **Examples**
 
