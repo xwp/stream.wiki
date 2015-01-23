@@ -15,6 +15,8 @@ The `query` subcommand can accept any query parameter as an argument.
 **Examples**
 
 ```bash
+$ wp stream query
+$ wp stream query --author=1
 $ wp stream query --author_role__not_in=administrator --date_after=2015-01-01T12:00:00
 $ wp stream query --author=1 --action=login --records_per_page=50 --fields=created
 ```
