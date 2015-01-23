@@ -27,7 +27,7 @@ Each record `object` contains these fields:
 
 ### Loop
 
-You can use the `wp_stream_query()` helper function to query a custom set of records. This function accepts one argument, an `array` of [query parameters](https://github.com/wp-stream/stream/wiki/Query-Reference#query-parameters).
+You can use the `wp_stream_query()` helper function to query a custom set of records. This function accepts one argument, an array of [query parameters](https://github.com/wp-stream/stream/wiki/Query-Reference#query-parameters).
 
 After you have queried a set of results, you can access the data of each record using a basic `foreach` loop.
 
