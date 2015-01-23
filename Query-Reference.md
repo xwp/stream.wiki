@@ -63,6 +63,17 @@ $ wp stream query --author_role__not_in=administrator --date_after=2015-01-01T12
 $ wp stream query --author=1 --action=login --records_per_page=50 --fields=created --order=asc
 ```
 
+The default `fields` output is:
+
+ * **`created`**
+ * **`ip`**
+ * **'author'**
+ * **'author_meta.user_login'**
+ * **'author_role'**
+ * **'summary'**
+
+Notice that you can retrieve specific fields from within the `author_meta` object using a `.` (dot).
+
 ## Query Parameters
 
 ### Author
