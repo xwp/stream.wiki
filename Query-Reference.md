@@ -22,8 +22,8 @@ Each record `object` contains these fields:
  * **`context`** _(string)_ - The context associated with the record.
  * **`action`** _(string)_ - The action associated with the record.
  * **`ip`** _(string)_ - The IP address of the record author.
- * **`author_meta`** _(object)_ - An `object` of `strings` containing additional author fields.
- * **`stream_meta`** _(object)_ - An `object` of `strings` containing additional record fields.
+ * **`author_meta`** _(object)_ - An object of strings containing additional author fields.
+ * **`stream_meta`** _(object)_ - An object of strings containing additional record fields.
 
 ### Loop
 
