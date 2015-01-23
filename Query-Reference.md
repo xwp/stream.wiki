@@ -8,7 +8,7 @@ This function accepts one argument, an array of query parameters.
 
 ### Using the WP-CLI command
 
-Since 2.0.3 Stream has a custom WP-CLI command available for querying records via the command line.
+Since [2.0.3](https://github.com/wp-stream/stream#202---january-15-2015) Stream has a custom WP-CLI command available for querying records via the command line.
 
 The `query` subcommand can accept any query parameter as an argument.
 
