@@ -8,7 +8,7 @@ This function accepts one argument, an array of query parameters.
 
 ### Using the WP-CLI command
 
-Since version 2.0.3 there is a custom WP-CLI command available for querying records via the command line.
+Since version `2.0.3` there is a custom WP-CLI command available for querying records via the command line.
 
 The `query` subcommand can accept any query parameter as an argument.
 
