@@ -1,27 +1,27 @@
-## How To Query Records
+## Description
 
-### Using the query helper function
+`WP_Stream_Query` is a class defined in `classes/class-wp-stream-query.php` and in many ways is similar to [`WP_Query`](http://codex.wordpress.org/Class_Reference/WP_Query) except it deals only with fetching activity records from WP Stream, not WordPress content.
 
-You can use the `wp_stream_query()` helper function to query a custom set of records.
+### Usage
 
-This function accepts one argument, an array of query parameters.
+You can use the `wp_stream_query()` helper function to query a custom set of records. This function accepts one argument, an array of query parameters.
 
-### Using the WP-CLI command
+**Example:**
 
-Since version `2.0.3` there is a custom WP-CLI command available for querying records via the command line.
+```php
+$args = array(
+	'records_per_page' => 50,
+	'author'           => 1,
+	
+);
+$records = wp_stream_query( $args );
 
-The `query` subcommand can accept any available query parameter as an argument.
-
-**Examples**
-
-```bash
-$ wp stream query
-$ wp stream query --author=1
-$ wp stream query --author_role__not_in=administrator --date_after=2015-01-01T12:00:00
-$ wp stream query --author=1 --action=login --records_per_page=50 --fields=created --order=asc
+foreach ( $records as $record ) {
+	echo $record->summary . '<br>';
+}
 ```
 
-## Available Query Parameters
+## Query Parameters
 
 ### Author
 Get records associated with certain authors.
