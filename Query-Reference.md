@@ -272,3 +272,25 @@ $records = wp_stream_query( array( 'orderby' => 'connector', 'order' => 'asc' ) 
 ```php
 $records = wp_stream_query( array( 'orderby' => 'author_role', 'order' => 'asc' ) );
 ```
+
+### Fields
+
+ * **`fields`** _(array)_ - An array of field names.
+
+Use the fields parameter to return only the portions of the record that you are interested in. All other fields will not be included in the results.
+
+This can improve the performance of your query and page load time when you only need a few pieces of data from a record and not the entire record itself.
+
+It's also important to note that these fields will appear in the record object in the same order that you place them in the query.
+
+**Get the created date of the latest records**
+
+```php
+$records = wp_stream_query( array( 'fields' => array( 'created' ) ) );
+```
+
+**Get the summary, created date and author ID of the latest 25 records**
+
+```php
+$records = wp_stream_query( array( 'records_per_page' => 25, 'fields' => array( 'summary', 'created', 'author' ) ) );
+```
