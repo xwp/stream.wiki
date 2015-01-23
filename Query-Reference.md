@@ -46,7 +46,7 @@ foreach ( $records as $record ) {
 }
 ```
 
-The above example will output 50 lines of record summaries that were authored by user ID `1` after January 1st, 2015.
+The above example will get the last 50 records that authored by user ID `1` after January 1st, 2015 and print each summary on a new line.
 
 ## Query Parameters
 
