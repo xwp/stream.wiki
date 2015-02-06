@@ -184,6 +184,8 @@ Now we need to tell Stream to include our new child class every time it loads th
 
 This will also make your custom Contexts and Actions appear in the Stream Records filter dropdown menus.
 
+To register a Connector, hook into the `wp_stream_connectors` filter from inside your plugin.
+
 ```php
 /**
  * Register the My Plugin connector for Stream
