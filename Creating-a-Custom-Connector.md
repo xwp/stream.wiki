@@ -177,3 +177,29 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 
 }
 ```
+
+## Registering A Connector
+
+Now we need to tell Stream to include our new child class every time it loads the rest of Connectors in Stream.
+
+This will also make your custom Contexts and Actions appear in the Stream Records filter dropdown menus.
+
+```php
+/**
+ * Register the My Plugin connector for Stream
+ *
+ * @filter wp_stream_connectors
+ *
+ * @param array $classes  Array of connector class names
+ *
+ * @return array
+ */
+function my_plugin_register_stream_connector( $classes ) {
+	require plugin_dir_path( __FILE__ ) . '/class-wp-stream-connector-my-plugin.php';
+
+	$classes[] = 'WP_Stream_Connector_My_Plugin'; // The name of your child class
+
+	return $classes;
+}
+add_filter( 'wp_stream_connectors', 'my_plugin_register_stream_connector' );
+```
