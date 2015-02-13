@@ -2,21 +2,6 @@
 
 These connectors track WordPress core actions.
 
-## Blogs
-
-_Requires multisite installation._
-
-**Since:** [1.4.0](https://github.com/wp-stream/stream/releases/tag/1.4.0)
-
-**Contexts**
-* {Blog Name}
-
-**Actions**
-* Updated
-* Created
-* Archived
-* Deleted
-
 ## Comments
 
 **Since:** [0.9.0](https://github.com/wp-stream/stream/releases/tag/0.9)
