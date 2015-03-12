@@ -8,4 +8,4 @@ stream query:
     fields: created,ip,author,author_meta.user_login,author_role,summary
 ```
 
-See `wp help stream query` or the [class' doc-block](https://github.com/wp-stream/stream/blob/develop/includes/wp-cli.php) for complete usage.
+See `wp help stream query` or the [class' DocBlock](https://github.com/wp-stream/stream/blob/develop/includes/wp-cli.php) for complete usage.
