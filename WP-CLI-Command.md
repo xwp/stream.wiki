@@ -1,5 +1,5 @@
 As you may noticed the `wp_stream_wp_cli_default_fields` filter is [removed](https://github.com/szepeviktor/stream/commit/93201c9ee169ab329808847fdd33fbf9e3fefcf4).
-This is an example how to set your default field in wp-cli way.
+This is an example how to set your default fields in wp-cli way.
 
 Put this in your [wp-cli.yml](http://wp-cli.org/config/)
 
