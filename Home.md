@@ -8,6 +8,7 @@ Have questions? Be sure to visit our [FAQ page](https://github.com/wp-stream/str
 * [Filter Reference](https://github.com/wp-stream/stream/wiki/Filter-Reference)
 * [Function Reference](https://github.com/wp-stream/stream/wiki/Function-Reference)
 * [Query Reference](https://github.com/wp-stream/stream/wiki/Query-Reference)
+* [WP-CLI-Command](https://github.com/wp-stream/stream/wiki/WP-CLI-Command)
 
 ### Connectors
 
