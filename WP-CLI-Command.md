@@ -30,5 +30,5 @@ You can override the default `fields` output by adding additional options to the
 
 ```yaml
 stream query:
-    fields: created,ip,author,author_meta.user_login,author_role,summary
+    fields: created,summary,author_meta.user_login
 ```
