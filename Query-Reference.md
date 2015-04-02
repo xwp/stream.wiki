@@ -50,7 +50,7 @@ The above example will get the last 50 records that authored by user ID `1` afte
 
 ### WP-CLI Command
 
-See the [WP-CLI Command](https://github.com/wp-stream/stream/wiki/WP-CLI-Command) wiki for instructions on how to query Stream records from the terminal.
+See the [WP-CLI Command](https://github.com/wp-stream/stream/wiki/WP-CLI-Command) wiki for instructions on how to query records via the command line.
 
 ## Query Parameters
 
