@@ -32,3 +32,19 @@ You can override the default `fields` output by adding additional options to the
 stream query:
     fields: created,summary,author_meta.user_login
 ```
+
+## Format
+
+There is also a reserved `format` argument available to change the output of the query results.
+
+ * **`table`** _(default)_ - Displays results in ASCII table format
+ * **`count`** - Displays only the number of results found
+ * **`json`** - Displays results in raw JSON format
+ * **`json_pretty`** - Displays results in a readable JSON format with whitespace
+
+**Example:**
+
+```bash
+$ wp stream query --format=count
+$ wp stream query --author=1 --format=json
+```
