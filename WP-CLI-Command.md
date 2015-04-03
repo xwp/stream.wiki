@@ -41,6 +41,7 @@ There is also a reserved `format` argument available to change the output of the
  * **`count`** - Displays only the number of results found
  * **`json`** - Displays results in raw JSON format
  * **`json_pretty`** - Displays results in a readable JSON format with whitespace
+ * **`csv`** - Displays results in CSV format
 
 **Example:**
 
