@@ -26,7 +26,7 @@ If the `fields` argument is undefined the default output will be:
 
 Notice that you can get specific fields from within an object field by using a `.` (dot).
 
-You can override the default `fields` output by adding additional options to the [`wp-cli.yml`](http://wp-cli.org/config/) configuration file in your project:
+You can override the default `fields` output using the [`wp-cli.yml`](http://wp-cli.org/config/) configuration file in your project:
 
 ```yaml
 stream query:
