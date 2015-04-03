@@ -15,6 +15,16 @@ $ wp stream query --author=1 --action=login --records_per_page=50 --fields=creat
 
 ## Fields
 
+You can use the [`fields`](https://github.com/wp-stream/stream/wiki/Query-Reference#fields) argument to fetch only the portions of the record that you are interested in.
+
+Fields will be displayed in the output in the same order that you place them into the argument.
+
+**Example:**
+
+```bash
+$ wp stream query --fields=created,author,ip,summary
+```
+
 If the `fields` argument is undefined the default output will be:
 
  * **`created`**
@@ -25,6 +35,8 @@ If the `fields` argument is undefined the default output will be:
  * **`summary`**
 
 Notice that you can get specific fields from within an object field by using a `.` (dot).
+
+
 
 You can override the default `fields` output using the [`wp-cli.yml`](http://wp-cli.org/config/) configuration file in your project:
 
