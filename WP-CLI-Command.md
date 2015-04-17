@@ -47,7 +47,7 @@ stream query:
 
 ## Format
 
-There is also a reserved `format` argument available to change the output of the query results.
+As of `2.0.4` there is also a reserved `format` argument available to change the output of the query results.
 
  * **`table`** _(default)_ - Displays results in ASCII table format
  * **`count`** - Displays only the number of results found
