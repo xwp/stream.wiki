@@ -104,6 +104,7 @@ Based on extension types used by `wp_ext2type()` found in [wp-includes/functions
 * Created
 * Updated
 * Trashed
+* Restored
 * Deleted
 
 ## Settings
