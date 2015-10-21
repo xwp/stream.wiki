@@ -116,6 +116,30 @@ class Connector extends \WP_Stream\Connector {
 	}
 
 	/**
+	 * Add action links to Stream drop row in admin list screen
+	 *
+	 * This method is optional.
+	 *
+	 * @param array  $links  Previous links registered
+	 * @param Record $record Stream record
+	 *
+	 * @return array Action links
+	 */
+	public function action_links( $links, $record ) {
+		// Check if the Foo or Bar exists
+		if ( $record->object_id && get_post_status( $record->object_id ) ) {
+			$post_type_name = $this->get_post_type_name( get_post_type( $record->object_id ) );
+			$action_link_text = sprintf(
+				esc_html_x( 'Edit %s', 'Post type singular name', 'stream' ),
+				$post_type_name
+			);
+			$links[ $action_link_text ] = get_edit_post_link( $post->ID );
+		}
+
+		return $links;
+	}
+
+	/**
 	 * Track create and update actions on Foos
 	 *
 	 * @param array $foo
@@ -145,30 +169,6 @@ class Connector extends \WP_Stream\Connector {
 			'foo', // Context
 			$action
 		);
-	}
-
-	/**
-	 * Add action links to Stream drop row in admin list screen
-	 *
-	 * This method is optional.
-	 *
-	 * @param array  $links  Previous links registered
-	 * @param Record $record Stream record
-	 *
-	 * @return array Action links
-	 */
-	public function action_links( $links, $record ) {
-		// Check if the Foo or Bar exists
-		if ( $record->object_id && get_post_status( $record->object_id ) ) {
-			$post_type_name = $this->get_post_type_name( get_post_type( $record->object_id ) );
-			$action_link_text = sprintf(
-				esc_html_x( 'Edit %s', 'Post type singular name', 'stream' ),
-				$post_type_name
-			);
-			$links[ $action_link_text ] = get_edit_post_link( $post->ID );
-		}
-
-		return $links;
 	}
 
 	/**
