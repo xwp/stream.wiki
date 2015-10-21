@@ -133,7 +133,7 @@ class Connector extends \WP_Stream\Connector {
 				esc_html_x( 'Edit %s', 'Post type singular name', 'stream' ),
 				$post_type_name
 			);
-			$links[ $action_link_text ] = get_edit_post_link( $post->ID );
+			$links[ $action_link_text ] = get_edit_post_link( $record->object_id );
 		}
 
 		return $links;
