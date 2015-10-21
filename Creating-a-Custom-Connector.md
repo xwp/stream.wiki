@@ -8,9 +8,9 @@ A Connector is comprised of six primary components:
 
 1. Connector name/slug
 2. Connector label
-3. Context labels
+3. Action callbacks
 4. Action labels
-5. Action callbacks
+5. Context labels
 6. Callback functions
 
 ## Understanding Contexts
@@ -29,19 +29,20 @@ For example, if there is a custom post type called "Books" and there is a book p
 
 ## The Connector Class
 
-Every Connector registered in Stream must be a child class that inherits from the main `WP_Stream_Connector` abstract class where the required arguments for Connector methods are defined.
+Every Connector registered in Stream must be a child class that inherits from the main `WP_Stream\Connector` abstract class where the required arguments for Connector methods are defined.
 
 ## Connector Example
 
 ```php
-class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
+namespace My_Plugin;
 
+class Connector extends \WP_Stream\Connector {
 	/**
-	 * Connector name/slug
+	 * Connector slug
 	 *
 	 * @var string
 	 */
-	public static $name = 'my_plugin';
+	public $name = 'my_plugin';
 
 	/**
 	 * Actions registered for this connector
@@ -52,9 +53,9 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	 *
 	 * @var array
 	 */
-	public static $actions = array(
-		'my_plugin_update_thingy',
-		'my_plugin_update_something',
+	public $actions = array(
+		'my_plugin_update_foo',
+		'my_plugin_update_bar',
 	);
 
 	/**
@@ -72,12 +73,9 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	 *
 	 * @return bool
 	 */
-	public static function is_dependency_satisfied() {
-		if (
-			class_exists( 'My_Plugin_Class' )
-			&&
-			version_compare( My_Plugin_Class::$version, self::PLUGIN_MIN_VERSION, '>=' )
-		) {
+	public function is_dependency_satisfied() {
+		$version_compare = version_compare( My_Plugin_Class::$version, self::PLUGIN_MIN_VERSION, '>=' );
+		if ( class_exists( 'My_Plugin_Class' ) && $version_compare ) {
 			return true;
 		}
 
@@ -89,7 +87,7 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	 *
 	 * @return string
 	 */
-	public static function get_label() {
+	public function get_label() {
 		return __( 'My Plugin', 'my-plugin-text-domain' );
 	}
 
@@ -98,10 +96,10 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	 *
 	 * @return array
 	 */
-	public static function get_context_labels() {
+	public function get_context_labels() {
 		return array(
-			'thingy'    => __( 'Thingy', 'my-plugin-text-domain' ),
-			'something' => __( 'Something', 'my-plugin-text-domain' ),
+			'foo'    => __( 'Foo', 'my-plugin-text-domain' ),
+			'bar' => __( 'Bar', 'my-plugin-text-domain' ),
 		);
 	}
 
@@ -110,71 +108,100 @@ class WP_Stream_Connector_My_Plugin extends WP_Stream_Connector {
 	 *
 	 * @return array
 	 */
-	public static function get_action_labels() {
-		// Common action verbs are already translated by Stream,
-		// so we can utilize the Stream text domain
+	public function get_action_labels() {
 		return array(
-			'created' => __( 'Created', 'stream' ),
-			'updated' => __( 'Updated', 'stream' ),
+			'created' => __( 'Created', 'my-plugin-text-domain' ),
+			'updated' => __( 'Updated', 'my-plugin-text-domain' ),
 		);
 	}
 
 	/**
-	 * Track create and update actions on Thingies
+	 * Track create and update actions on Foos
 	 *
-	 * @param array $thingy
+	 * @param array $foo
 	 * @param bool  $is_new
 	 *
 	 * @return void
 	 */
-	public static function callback_my_plugin_update_thingy( $thingy, $is_new ) {
-		self::log(
+	public function callback_my_plugin_update_foo( $foo, $is_new ) {
+		$action = __( 'updated', 'my-plugin-text-domain' );
+		if ( $is_new ) {
+			$action = __( 'created', 'my-plugin-text-domain' );
+		}
+		$this->log(
 			// Summary message
 			sprintf(
-				__( '"%1$s" thingy %2$s', 'my-plugin-text-domain' ),
-				$thingy['title'],
-				$is_new ? __( 'created', 'stream' ) : __( 'updated', 'stream' )
+				__( '"%1$s" foo %2$s', 'my-plugin-text-domain' ),
+				$foo['title'],
+				$action
 			),
 			// This array is compacted and saved as Stream meta
 			array(
-				'action' => $is_new,
-				'id'     => $thingy['id'],
-				'title'  => $thingy['title'],
+				'action' => $action,
+				'id'     => $foo['id'],
+				'title'  => $foo['title'],
 			),
-			$thingy['id'], // Object ID
-			'thingy', // Context
-			$is_new ? 'created' : 'updated' // Action
+			$foo['id'], // Object ID
+			'foo', // Context
+			$action
 		);
 	}
 
 	/**
-	 * Track create and update actions on Somethings
+	 * Add action links to Stream drop row in admin list screen
 	 *
-	 * @param array $something
+	 * This method is optional.
+	 *
+	 * @param array  $links  Previous links registered
+	 * @param Record $record Stream record
+	 *
+	 * @return array Action links
+	 */
+	public function action_links( $links, $record ) {
+		// Check if the Foo or Bar exists
+		if ( $record->object_id && get_post_status( $record->object_id ) ) {
+			$post_type_name = $this->get_post_type_name( get_post_type( $record->object_id ) );
+			$action_link_text = sprintf(
+				esc_html_x( 'Edit %s', 'Post type singular name', 'stream' ),
+				$post_type_name
+			);
+			$links[ $action_link_text ] = get_edit_post_link( $post->ID );
+		}
+
+		return $links;
+	}
+
+	/**
+	 * Track create and update actions on Bars
+	 *
+	 * @param array $bar
 	 * @param bool  $is_new
 	 *
 	 * @return void
 	 */
-	public static function callback_my_plugin_update_something( $something, $is_new ) {
-		self::log(
+	public function callback_my_plugin_update_bar( $bar, $is_new ) {
+		$action = __( 'updated', 'my-plugin-text-domain' );
+		if ( $is_new ) {
+			$action = __( 'created', 'my-plugin-text-domain' );
+		}
+		$this->log(
 			// Summary message
 			sprintf(
-				__( '"%1$s" something %2$s', 'my-plugin-text-domain' ),
-				$something['title'],
-				$is_new ? __( 'created', 'stream' ) : __( 'updated', 'stream' )
+				__( '"%1$s" bar %2$s', 'my-plugin-text-domain' ),
+				$bar['title'],
+				$action
 			),
 			// This array is compacted and saved as Stream meta
 			array(
-				'action' => $is_new,
-				'id'     => $something['id'],
-				'title'  => $something['title'],
+				'action' => $action,
+				'id'     => $bar['id'],
+				'title'  => $bar['title'],
 			),
-			$something['id'], // Object ID
-			'something', // Context
-			$is_new ? 'created' : 'updated' // Action
+			$bar['id'], // Object ID
+			'bar', // Context
+			$action // Action
 		);
 	}
-
 }
 ```
 
@@ -199,7 +226,7 @@ To register a Connector, hook into the `wp_stream_connectors` filter from inside
 function my_plugin_register_stream_connector( $classes ) {
 	require plugin_dir_path( __FILE__ ) . '/class-wp-stream-connector-my-plugin.php';
 
-	$classes[] = 'WP_Stream_Connector_My_Plugin'; // The name of your child class
+	$classes[] = '\My_Plugin\Connector'; // The name of your child class
 
 	return $classes;
 }
