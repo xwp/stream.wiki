@@ -226,7 +226,22 @@ To register a Connector, hook into the `wp_stream_connectors` filter from inside
 function my_plugin_register_stream_connector( $classes ) {
 	require plugin_dir_path( __FILE__ ) . '/class-wp-stream-connector-my-plugin.php';
 
-	$classes[] = '\My_Plugin\Connector'; // The name of your child class
+	$class_name = '\My_Plugin\Connector';
+
+	if ( ! class_exists( $class_name ) ) {
+		return;
+	}
+
+	$stream = wp_stream_get_instance()
+	$class = new $class_name( $stream->log );
+
+	if ( ! method_exists( $class, 'is_dependency_satisfied' ) ) {
+		return;
+	}
+
+	if ( $class->is_dependency_satisfied() ) {
+		$classes[] = $class;
+	}
 
 	return $classes;
 }
