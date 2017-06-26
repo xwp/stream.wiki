@@ -1,3 +1,5 @@
+> The below documentation is outdated and will not work. For correct and working instructions to edit stream query, look at this issue: [Query Reference documentation Wrong](https://github.com/xwp/stream/issues/847#issuecomment-218301927)
+
 ## Description
 
 `WP_Stream_Query` is a class defined in [`classes/class-wp-stream-query.php`](https://github.com/wp-stream/stream/blob/master/classes/class-wp-stream-query.php) and in many ways is similar to [`WP_Query`](http://codex.wordpress.org/Class_Reference/WP_Query) except it deals only with fetching activity records from WP Stream, not WordPress content.
