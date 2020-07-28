@@ -233,7 +233,7 @@ function my_plugin_register_stream_connector( $classes ) {
 	}
 
 	$stream = wp_stream_get_instance();
-	$class = new $class_name( $stream->log );
+	$class = new $class_name();
 
 	if ( ! method_exists( $class, 'is_dependency_satisfied' ) ) {
 		return;
