@@ -18,35 +18,3 @@ Stream Settings on the other hand can be changed by any role that has been grant
 
 If you would like certain roles to not be able to change Stream Settings, then the `manage_options` capability should be removed from their role. In general, it is best practice not to block Administrators from anything. This is why Stream is manageable by Administrators by default.
 
-If you would like certain _users_ to not be able to change Stream Settings, then you can do this:
-
-```php
-/**
- * Hide Stream from a specific list of users.
- *
- * @filter wp_stream_disable_admin_access
- *
- * @return bool
- */
-function my_site_hide_stream_from_users() {
-	// A list of usernames you want to block from accessing Stream
-	$usernames = array(
-		'frankiejarrett',
-		'lukecarbis',
-		'shadysharaf',
-	);
-
-	$current_user = wp_get_current_user();
-
-	if (
-		isset( $current_user->user_login )
-		&&
-		in_array( $current_user->user_login, $usernames )
-	) {
-		return true;
-	}
-
-	return false;
-}
-add_filter( 'wp_stream_disable_admin_access', 'my_site_hide_stream_from_users' );
-```
