@@ -31,219 +31,185 @@ For example, if there is a custom post type called "Books" and there is a book p
 
 Every Connector registered in Stream must be a child class that inherits from the main `WP_Stream\Connector` abstract class where the required arguments for Connector methods are defined.
 
-## Connector Example
+## Creating a Custom Stream Connector
+
+To log custom events from your plugin or theme using Stream, you'll need to create a custom Connector. This involves:
+
+- **Registering the Connector Class:** Integrate your custom connector into Stream.
+- **Defining Actions and Callbacks:** Specify WordPress hooks (actions) and the corresponding callback functions that will create log records.
+- **Setting Up Labels:** Configure the labels displayed on the Stream admin screens.
+
+### Example: Stream Observer Connector
+
+The following example demonstrates how to create a simple Stream Connector that logs visits to the Stream Settings and Alerts admin screens. While this example is more illustrative than practical, it effectively demonstrates the core concepts involved in building a custom Stream Connector.
+
+### Step 1: Register the Connector
+
+In the main plugin file, you’ll need to register your connector class with Stream using the `wp_stream_connectors` filter:
 
 ```php
-namespace My_Plugin;
+<?php
+/**
+ * Plugin Name: Stream Observer Connector
+ *
+ * @package Stream_Observer
+ */
+
+namespace Stream_Observer;
+
+/**
+ * Register the Stream Observer connector.
+ *
+ * @param array $classes Array of connector class names.
+ *
+ * @return array
+ */
+add_filter(
+	'wp_stream_connectors',
+	function ( $classes ) {
+		require plugin_dir_path( __FILE__ ) . '/classes/class-connector.php';
+
+		$classes[] = new Connector();
+
+		return $classes;
+	}
+);
+```
+
+### Step 2: Define the Connector Class
+
+Next, create the connector class that defines the actions to be logged and their corresponding callback functions.
+
+```php
+<?php
+/**
+ * Stream Observer - a connector to log Stream admin screens visits.
+ *
+ * @package Stream_Observer
+ */
+
+namespace Stream_Observer;
 
 class Connector extends \WP_Stream\Connector {
 	/**
-	 * Connector slug
+	 * "Visited" action slug.
+	 */
+	const ACTION_VISITED = 'visited';
+
+	/**
+	 * "Admin" context slug.
+	 */
+	const CONTEXT_ADMIN = 'admin';
+
+	/**
+	 * Connector slug.
 	 *
 	 * @var string
 	 */
-	public $name = 'my_plugin';
+	public $name = 'stream_observer';
 
 	/**
-	 * Actions registered for this connector
+	 * Actions registered for this connector.
 	 *
-	 * These are actions that My Plugin has created, we are defining them here to
-	 * tell Stream to run a callback each time this action is fired so we can
-	 * log information about what happened.
+	 * These are actions (WordPress hooks) that the Stream_Observer connector
+	 * will listen to. Whenever an action from this list is triggered, Stream
+	 * will run a callback function defined in the connector class.
+	 *
+	 * The callback function names follow the format: `callback_{action_name}`.
 	 *
 	 * @var array
 	 */
 	public $actions = array(
-		'my_plugin_update_foo',
-		'my_plugin_update_bar',
+		'current_screen',
 	);
 
 	/**
-	 * The minimum version required for My Plugin
-	 *
-	 * @const string
-	 */
-	const PLUGIN_MIN_VERSION = '1.0.0';
-
-	/**
-	 * Display an admin notice if plugin dependencies are not satisfied
-	 *
-	 * If My Plugin does not have the minimum required version number specified
-	 * in the constant above, then Stream will display an admin notice for us.
-	 *
-	 * @return bool
-	 */
-	public function is_dependency_satisfied() {
-		$version_compare = version_compare( My_Plugin_Class::$version, self::PLUGIN_MIN_VERSION, '>=' );
-		if ( class_exists( 'My_Plugin_Class' ) && $version_compare ) {
-			return true;
-		}
-
-		return false;
-	}
-
-	/**
-	 * Return translated connector label
+	 * Return translated connector label.
 	 *
 	 * @return string
 	 */
 	public function get_label() {
-		return __( 'My Plugin', 'my-plugin-text-domain' );
+		return __( 'Stream Observer', 'stream-observer' );
 	}
 
 	/**
-	 * Return translated context labels
+	 * Return translated context labels.
 	 *
 	 * @return array
 	 */
 	public function get_context_labels() {
 		return array(
-			'foo'    => __( 'Foo', 'my-plugin-text-domain' ),
-			'bar' => __( 'Bar', 'my-plugin-text-domain' ),
+			self::CONTEXT_ADMIN => __( 'Admin', 'stream-observer' ),
 		);
 	}
 
 	/**
-	 * Return translated action labels
+	 * Return translated action labels.
 	 *
 	 * @return array
 	 */
 	public function get_action_labels() {
 		return array(
-			'created' => __( 'Created', 'my-plugin-text-domain' ),
-			'updated' => __( 'Updated', 'my-plugin-text-domain' ),
+			self::ACTION_VISITED => __( 'Visited', 'stream-observer' ),
 		);
 	}
 
 	/**
-	 * Add action links to Stream drop row in admin list screen
+	 * Track `current_screen` action and log Stream screens visits.
 	 *
-	 * This method is optional.
-	 *
-	 * @param array  $links  Previous links registered
-	 * @param Record $record Stream record
-	 *
-	 * @return array Action links
-	 */
-	public function action_links( $links, $record ) {
-		// Check if the Foo or Bar exists
-		if ( $record->object_id && get_post_status( $record->object_id ) ) {
-			$post_type_name = $this->get_post_type_name( get_post_type( $record->object_id ) );
-			$action_link_text = sprintf(
-				esc_html_x( 'Edit %s', 'Post type singular name', 'stream' ),
-				$post_type_name
-			);
-			$links[ $action_link_text ] = get_edit_post_link( $record->object_id );
-		}
-
-		return $links;
-	}
-
-	/**
-	 * Track create and update actions on Foos
-	 *
-	 * @param array $foo
-	 * @param bool  $is_new
+	 * @param \WP_Screen $current_screen Current `WP_Screen` object.
 	 *
 	 * @return void
 	 */
-	public function callback_my_plugin_update_foo( $foo, $is_new ) {
-		$action = __( 'updated', 'my-plugin-text-domain' );
-		if ( $is_new ) {
-			$action = __( 'created', 'my-plugin-text-domain' );
+	public function callback_current_screen( $current_screen ) {
+		if ( ! ( $current_screen instanceof \WP_Screen ) ) {
+			return;
 		}
-		$this->log(
-			// Summary message
-			sprintf(
-				__( '"%1$s" foo %2$s', 'my-plugin-text-domain' ),
-				$foo['title'],
-				$action
-			),
-			// This array is compacted and saved as Stream meta
-			array(
-				'action' => $action,
-				'id'     => $foo['id'],
-				'title'  => $foo['title'],
-			),
-			$foo['id'], // Object ID
-			'foo', // Context
-			$action
+
+		// We want to log visits to the Alerts or Settings screens.
+		$tracked_screens = array(
+			'edit-wp_stream_alerts'          => __( 'Alerts', 'stream-observer' ),
+			'stream_page_wp_stream_settings' => __( 'Settings', 'stream-observer' ),
 		);
-	}
 
-	/**
-	 * Track create and update actions on Bars
-	 *
-	 * @param array $bar
-	 * @param bool  $is_new
-	 *
-	 * @return void
-	 */
-	public function callback_my_plugin_update_bar( $bar, $is_new ) {
-		$action = __( 'updated', 'my-plugin-text-domain' );
-		if ( $is_new ) {
-			$action = __( 'created', 'my-plugin-text-domain' );
+		if ( ! isset( $tracked_screens[ $current_screen->id ] ) ) {
+			return;
 		}
+
 		$this->log(
-			// Summary message
-			sprintf(
-				__( '"%1$s" bar %2$s', 'my-plugin-text-domain' ),
-				$bar['title'],
-				$action
-			),
-			// This array is compacted and saved as Stream meta
+			/* translators: %1$s: Stream admin screen title, e.g. "Alerts".. */
+			__( 'Stream "%1$s" screen visited', 'stream-observer' ),
+			// This array will be compacted and saved as Stream meta.
 			array(
-				'action' => $action,
-				'id'     => $bar['id'],
-				'title'  => $bar['title'],
+				'title' => $tracked_screens[ $current_screen->id ],
+				'id'    => $current_screen->id,
 			),
-			$bar['id'], // Object ID
-			'bar', // Context
-			$action // Action
+			// Stream admin screens don't use numeric IDs so we set object ID to 0.
+			0,
+			self::CONTEXT_ADMIN,
+			self::ACTION_VISITED,
 		);
 	}
 }
 ```
 
-## Registering A Connector
+### Key Components of the Connector
 
-Now we need to tell Stream to include our new child class every time it loads the rest of Connectors in Stream.
-
-This will also make your custom Contexts and Actions appear in the Stream Records filter dropdown menus.
-
-To register a Connector, hook into the `wp_stream_connectors` filter from inside your plugin.
+#### Actions to Listen To
+The connector listens to the `current_screen` action, which is defined in the `$actions` array:
 
 ```php
-/**
- * Register the My Plugin connector for Stream
- *
- * @filter wp_stream_connectors
- *
- * @param array $classes  Array of connector class names
- *
- * @return array
- */
-function my_plugin_register_stream_connector( $classes ) {
-	require plugin_dir_path( __FILE__ ) . '/class-wp-stream-connector-my-plugin.php';
-
-	$class_name = '\My_Plugin\Connector';
-
-	if ( ! class_exists( $class_name ) ) {
-		return;
-	}
-
-	$stream = wp_stream_get_instance();
-	$class = new $class_name();
-
-	if ( ! method_exists( $class, 'is_dependency_satisfied' ) ) {
-		return;
-	}
-
-	if ( $class->is_dependency_satisfied() ) {
-		$classes[] = $class;
-	}
-
-	return $classes;
-}
-add_filter( 'wp_stream_connectors', 'my_plugin_register_stream_connector' );
+public $actions = array(
+    'current_screen',
+);
 ```
+
+#### Logging Events
+
+The callback function `callback_current_screen` triggers whenever the `current_screen` action is called. It logs the visit using the `$this->log( ... )` method:
+
+```php
+public function callback_current_screen( $current_screen )
+```
+
+This example provides a foundational understanding of how to create a custom Stream Connector. You can expand on this by adding more actions and logic to suit your plugin or theme’s needs.
