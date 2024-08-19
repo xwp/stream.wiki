@@ -187,9 +187,32 @@ Displays an HTML comment in the front-end head to indicate that Stream is activa
 add_filter( 'wp_stream_frontend_indicator', $comment );
 ```
 
-
 ***
 
+### `wp_stream_log_data`
+
+Allows modification of the data logged in Stream from a connector. Returning `false` to this filter will skip logging the data entirely.
+
+For examples of this in use, see the `log_override()` methods in some of the custom Connectors including the [User Switching Connector](https://github.com/xwp/stream/blob/abc53ab8397dae1a70b883d7f5ecee019e595c03/connectors/class-connector-user-switching.php#L94) and the [WordPress SEO Connector](https://github.com/xwp/stream/blob/abc53ab8397dae1a70b883d7f5ecee019e595c03/connectors/class-connector-wordpress-seo.php#L444). 
+
+#### Return 
+
+`$data` **(array|false)** An array to be used in the log or false if it should not be logged.
+
+#### Params
+
+`$data` **(array)** The data from the Connector log function.
+
+#### Changelog
+
+**Since** 2.0.0-beta1
+
+**Source file:** classes/class-log.php
+
+```php
+apply_filters( 'wp_stream_log_data', $data );
+```
+***
 
 ### `wp_stream_record_array`
 
