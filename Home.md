@@ -20,3 +20,4 @@ Have questions? Be sure to visit our [FAQ page](https://github.com/wp-stream/str
 * [Customizing who can view and manage Stream](https://github.com/wp-stream/stream/wiki/Customizing-who-can-view-and-manage-Stream)
 * [Change the menu position of Stream](https://github.com/wp-stream/stream/wiki/Change-the-menu-position-of-Stream)
 * [Turn off the front end indicator](https://github.com/wp-stream/stream/wiki/Turn-off-the-front-end-indicator)
+* [Connecting an MCP Client to Stream](https://github.com/xwp/stream/wiki/Connecting-an-MCP-Client-to-Stream)
