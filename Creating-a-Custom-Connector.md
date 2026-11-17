@@ -102,26 +102,26 @@ class Connector extends \WP_Stream\Connector {
 	const CONTEXT_ADMIN = 'admin';
 
 	/**
-	 * Connector slug.
+	 * Set the connector slug and the actions registered for this connector.
 	 *
-	 * @var string
-	 */
-	public $name = 'stream_observer';
-
-	/**
-	 * Actions registered for this connector.
+	 * The `$name` and `$actions` properties are inherited from
+	 * `WP_Stream\Connector`. Assign them here instead of redeclaring them.
+	 * Stream 4.5.0 added native types to these properties, and PHP requires a
+	 * redeclared property to match the parent's type exactly. Assigning the
+	 * values works with every version of Stream.
 	 *
-	 * These are actions (WordPress hooks) that the Stream_Observer connector
-	 * will listen to. Whenever an action from this list is triggered, Stream
-	 * will run a callback function defined in the connector class.
+	 * The actions are WordPress hooks that the Stream_Observer connector will
+	 * listen to. Whenever an action from this list is triggered, Stream will
+	 * run a callback function defined in the connector class.
 	 *
 	 * The callback function names follow the format: `callback_{action_name}`.
-	 *
-	 * @var array
 	 */
-	public $actions = array(
-		'current_screen',
-	);
+	public function __construct() {
+		$this->name    = 'stream_observer';
+		$this->actions = array(
+			'current_screen',
+		);
+	}
 
 	/**
 	 * Return translated connector label.
@@ -196,12 +196,15 @@ class Connector extends \WP_Stream\Connector {
 ### Key Components of the Connector
 
 #### Actions to Listen To
-The connector listens to the `current_screen` action, which is defined in the `$actions` array:
+The connector listens to the `current_screen` action, which is assigned to the `$actions` property in the constructor:
 
 ```php
-public $actions = array(
-    'current_screen',
-);
+public function __construct() {
+    $this->name    = 'stream_observer';
+    $this->actions = array(
+        'current_screen',
+    );
+}
 ```
 
 #### Logging Events
